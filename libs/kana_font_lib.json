@@ -1,0 +1,2404 @@
+{
+  "kana_chars": {
+    "hira": [
+      "ぁ",
+      "あ",
+      "ぃ",
+      "い",
+      "ぅ",
+      "う",
+      "ぇ",
+      "え",
+      "ぉ",
+      "お",
+      "か",
+      "が",
+      "き",
+      "ぎ",
+      "く",
+      "ぐ",
+      "け",
+      "げ",
+      "こ",
+      "ご",
+      "さ",
+      "ざ",
+      "し",
+      "じ",
+      "す",
+      "ず",
+      "せ",
+      "ぜ",
+      "そ",
+      "ぞ",
+      "た",
+      "だ",
+      "ち",
+      "ぢ",
+      "っ",
+      "つ",
+      "づ",
+      "て",
+      "で",
+      "と",
+      "ど",
+      "な",
+      "に",
+      "ぬ",
+      "ね",
+      "の",
+      "は",
+      "ば",
+      "ぱ",
+      "ひ",
+      "び",
+      "ぴ",
+      "ふ",
+      "ぶ",
+      "ぷ",
+      "へ",
+      "べ",
+      "ぺ",
+      "ほ",
+      "ぼ",
+      "ぽ",
+      "ま",
+      "み",
+      "む",
+      "め",
+      "も",
+      "ゃ",
+      "や",
+      "ゅ",
+      "ゆ",
+      "ょ",
+      "よ",
+      "ら",
+      "り",
+      "る",
+      "れ",
+      "ろ",
+      "ゎ",
+      "わ",
+      "ゐ",
+      "ゑ",
+      "を",
+      "ん",
+      "ゔ",
+      "ゕ",
+      "ゖ"
+    ],
+    "kata": [
+      "ァ",
+      "ア",
+      "ィ",
+      "イ",
+      "ゥ",
+      "ウ",
+      "ェ",
+      "エ",
+      "ォ",
+      "オ",
+      "カ",
+      "ガ",
+      "キ",
+      "ギ",
+      "ク",
+      "グ",
+      "ケ",
+      "ゲ",
+      "コ",
+      "ゴ",
+      "サ",
+      "ザ",
+      "シ",
+      "ジ",
+      "ス",
+      "ズ",
+      "セ",
+      "ゼ",
+      "ソ",
+      "ゾ",
+      "タ",
+      "ダ",
+      "チ",
+      "ヂ",
+      "ッ",
+      "ツ",
+      "ヅ",
+      "テ",
+      "デ",
+      "ト",
+      "ド",
+      "ナ",
+      "ニ",
+      "ヌ",
+      "ネ",
+      "ノ",
+      "ハ",
+      "バ",
+      "パ",
+      "ヒ",
+      "ビ",
+      "ピ",
+      "フ",
+      "ブ",
+      "プ",
+      "ヘ",
+      "ベ",
+      "ペ",
+      "ホ",
+      "ボ",
+      "ポ",
+      "マ",
+      "ミ",
+      "ム",
+      "メ",
+      "モ",
+      "ャ",
+      "ヤ",
+      "ュ",
+      "ユ",
+      "ョ",
+      "ヨ",
+      "ラ",
+      "リ",
+      "ル",
+      "レ",
+      "ロ",
+      "ヮ",
+      "ワ",
+      "ヰ",
+      "ヱ",
+      "ヲ",
+      "ン",
+      "ヴ",
+      "ヵ",
+      "ヶ",
+      "ヷ",
+      "ヸ",
+      "ヹ",
+      "ヺ"
+    ],
+    "n_hira": 86,
+    "n_kata": 90
+  },
+  "excluded_no_kana": [
+    {
+      "source": "external",
+      "postscript": "熱情俪中黑V1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷中宋v1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷粗圓v1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷粗宋v1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷粗黑v1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷細黑v1.0"
+    },
+    {
+      "source": "external",
+      "postscript": "熱情儷金黑v1.0"
+    }
+  ],
+  "n_fonts": 120,
+  "n_local": 93,
+  "n_external": 27,
+  "n_design_groups": 115,
+  "fonts": [
+    {
+      "source": "local93",
+      "postscript": "YWBaiDiDiao-Bold",
+      "family": "YW BaiDiDiao Bold",
+      "path": "fonts/攸望白底雕-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "e0ffb240b8e9",
+      "design_group": "e0ffb240b8e9",
+      "kana_id": 0,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWBaiDiDiao-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWBaoNuTi-Medium",
+      "family": "YW BaoNuTi Medium",
+      "path": "fonts/攸望暴怒体-中（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "291b92407dfc",
+      "design_group": "291b92407dfc",
+      "kana_id": 1,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWBaoNuTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWBoBoHei-Bold",
+      "family": "YW  BoBoHei Bold",
+      "path": "fonts/攸望波波黑-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "8763168f8fc8",
+      "design_group": "8763168f8fc8",
+      "kana_id": 2,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWBoBoHei-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWChunTianGongYi-Bold",
+      "family": "YW ChunTianGongYi Bold",
+      "path": "fonts/攸望春田工艺体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "cc6da0c10208",
+      "design_group": "cc6da0c10208",
+      "kana_id": 3,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWChunTianGongYi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWDanGuYin-Medium",
+      "family": "YW DanGuYin Medium",
+      "path": "fonts/攸望淡古印-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "f62a63973df3",
+      "design_group": "f62a63973df3",
+      "kana_id": 4,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWDanGuYin-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWDianYiTi-Medium",
+      "family": "YW DianYiTi Medium",
+      "path": "fonts/攸望电影体-中（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "afe1d483edb1",
+      "design_group": "afe1d483edb1",
+      "kana_id": 5,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWDianYiTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWDouDouTi-Regular",
+      "family": "YW DouDouTi Regular",
+      "path": "fonts/攸望抖抖体-准（简繁）V3.1.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "6579988da54f",
+      "design_group": "6579988da54f",
+      "kana_id": 6,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWDouDouTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWFangFangYuanTi-Regular",
+      "family": "YW FangFangYuanTi Regular",
+      "path": "fonts/攸望方方圆体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "4ba13b44a154",
+      "design_group": "4ba13b44a154",
+      "kana_id": 7,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWFangFangYuanTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWFangYuanTi-Medium",
+      "family": "YW FangYuanTi Medium",
+      "path": "fonts/攸望方圆体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "ef8fc3bbc3d9",
+      "design_group": "ef8fc3bbc3d9",
+      "kana_id": 8,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWFangYuanTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWGuJinZi-Bold",
+      "family": "YW GuJinZi Bold",
+      "path": "fonts/攸望古今髭-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "54972d1320c9",
+      "design_group": "54972d1320c9",
+      "kana_id": 9,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWGuJinZi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHaiBaoTi-Bold",
+      "family": "YW HaiBaoTi Bold",
+      "path": "fonts/攸望海报体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "b88445fa8485",
+      "design_group": "b88445fa8485",
+      "kana_id": 10,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHaiBaoTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHaiBaoTi-Heavy",
+      "family": "YW HaiBaoTi Heavy",
+      "path": "fonts/攸望海报体-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "44c0bcf62677",
+      "design_group": "44c0bcf62677",
+      "kana_id": 11,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHaiBaoTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiDiDiao-Bold",
+      "family": "YW HeiDiDiao Bold",
+      "path": "fonts/攸望黑底雕-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "4a91b1a1a946",
+      "design_group": "4a91b1a1a946",
+      "kana_id": 12,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiDiDiao-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTI-Medium",
+      "family": "YW HeiTI Medium",
+      "path": "fonts/攸望黑体-中（简繁）V3.2.1.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c3b5c61fb45a",
+      "design_group": "c3b5c61fb45a",
+      "kana_id": 13,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTI-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-Bold",
+      "family": "YW HeiTi Bold",
+      "path": "fonts/攸望黑体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "8af46bdd8daf",
+      "design_group": "8af46bdd8daf",
+      "kana_id": 14,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-ExtraHeavy",
+      "family": "YW HeiTi Ultra",
+      "path": "fonts/攸望黑体-超特粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "434ff12f1c4c",
+      "design_group": "434ff12f1c4c",
+      "kana_id": 15,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-ExtraHeavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-Heavy",
+      "family": "YW HeiTi Heavy",
+      "path": "fonts/攸望黑体-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "70cee7cbaee8",
+      "design_group": "70cee7cbaee8",
+      "kana_id": 16,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-Light",
+      "family": "YW HeiTi Light",
+      "path": "fonts/攸望黑体-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "7b5c4c0876dc",
+      "design_group": "7b5c4c0876dc",
+      "kana_id": 17,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-Regular",
+      "family": "YW HeiTi Regular",
+      "path": "fonts/攸望黑体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "54ecffe8f56c",
+      "design_group": "54ecffe8f56c",
+      "kana_id": 18,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiTi-SemiBold",
+      "family": "YW HeiTi SemiBold",
+      "path": "fonts/攸望黑体-中粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "26ae3a627f2c",
+      "design_group": "26ae3a627f2c",
+      "kana_id": 19,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWHeiZhongTi-Bold",
+      "family": "YW HeiZhongTi Bold",
+      "path": "fonts/攸望黑钟体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "9b0d0d2bf7b2",
+      "design_group": "9b0d0d2bf7b2",
+      "kana_id": 20,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWHeiZhongTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiangYuanTi-Bold",
+      "family": "YW JiangYuanTi Bold",
+      "path": "fonts/攸望降圆体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "53fab9ab6d05",
+      "design_group": "53fab9ab6d05",
+      "kana_id": 21,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiangYuanTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoKeShu-Bold",
+      "family": "YW JiaoKeShu Bold",
+      "path": "fonts/攸望教科书-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "fcdeae093048",
+      "design_group": "fcdeae093048",
+      "kana_id": 22,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoKeShu-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoKeShu-Light",
+      "family": "YW JiaoKeShu Light",
+      "path": "fonts/攸望教科书-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "57a24c8988bd",
+      "design_group": "57a24c8988bd",
+      "kana_id": 23,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoKeShu-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoKeShu-Regular",
+      "family": "YW JiaoKeShu Regular",
+      "path": "fonts/攸望教科书-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "23b85c8f9d91",
+      "design_group": "23b85c8f9d91",
+      "kana_id": 24,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoKeShu-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoMinTi-Bold",
+      "family": "YW JiaoMinTi Bold",
+      "path": "fonts/攸望角明体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "80fd769705d2",
+      "design_group": "80fd769705d2",
+      "kana_id": 25,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoMinTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoMinTi-DemiBold",
+      "family": "YW JiaoMinTi Medium",
+      "path": "fonts/攸望角明体-中（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "94582d5a094d",
+      "design_group": "94582d5a094d",
+      "kana_id": 26,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoMinTi-DemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoMinTi-Light",
+      "family": "YW JiaoMinTi Light",
+      "path": "fonts/攸望角明体-细（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "5db3958dd642",
+      "design_group": "5db3958dd642",
+      "kana_id": 27,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoMinTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJiaoMinTi-Regular",
+      "family": "YW JiaoMinTi Regular",
+      "path": "fonts/攸望角明体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "2bc0b144658e",
+      "design_group": "2bc0b144658e",
+      "kana_id": 28,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJiaoMinTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWJieXingTi-Regular",
+      "family": "YW JieXingTi Regular",
+      "path": "fonts/攸望解星体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "0cf10b53dd15",
+      "design_group": "0cf10b53dd15",
+      "kana_id": 29,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWJieXingTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKaiShuTi-Bold",
+      "family": "YW KaiShuTi Bold",
+      "path": "fonts/攸望楷书体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "b064527a1359",
+      "design_group": "b064527a1359",
+      "kana_id": 30,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKaiShuTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKaiTi-Bold",
+      "family": "YW KaiTi Bold",
+      "path": "fonts/攸望楷体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "5f13a15a8256",
+      "design_group": "5f13a15a8256",
+      "kana_id": 31,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKaiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKaiTi-Light",
+      "family": "YW KaiTi Light",
+      "path": "fonts/攸望楷体-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "f43a9f974726",
+      "design_group": "f43a9f974726",
+      "kana_id": 32,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKaiTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKaiTi-Medium",
+      "family": "YW KaiTi Medium",
+      "path": "fonts/攸望楷体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "96650cbad9f4",
+      "design_group": "96650cbad9f4",
+      "kana_id": 33,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKaiTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKaiTi-Regular",
+      "family": "YW KaiTi Regular",
+      "path": "fonts/攸望楷体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "d8a3e3e50050",
+      "design_group": "d8a3e3e50050",
+      "kana_id": 34,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKaiTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWKanTingLiu-Bold",
+      "family": "YW KanTingLiu Bold",
+      "path": "fonts/攸望勘亭流-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "13f04aa43a1b",
+      "design_group": "13f04aa43a1b",
+      "kana_id": 35,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWKanTingLiu-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWLeiGuiTi-Bold",
+      "family": "YW LeiGuiTi Bold",
+      "path": "fonts/攸望雷鬼体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "c2e38a85800d",
+      "design_group": "c2e38a85800d",
+      "kana_id": 36,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWLeiGuiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWLiLiTi-Bold",
+      "family": "YW LiLiTi Bold",
+      "path": "fonts/攸望礼隶体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "40616dac0197",
+      "design_group": "40616dac0197",
+      "kana_id": 37,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWLiLiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWLiuLiTi-Medium",
+      "family": "YW LiuLiTi Medium",
+      "path": "fonts/攸望流隶体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "fab4b61cb199",
+      "design_group": "fab4b61cb199",
+      "kana_id": 38,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWLiuLiTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWLongZhuTi-Medium",
+      "family": "YW LongZhuTi Medium",
+      "path": "fonts/攸望龙珠体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "f92b7c2995fe",
+      "design_group": "f92b7c2995fe",
+      "kana_id": 39,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWLongZhuTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWLuoDanTi-Bold",
+      "family": "YWLuoDanTi Bold",
+      "path": "fonts/攸望罗丹体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "70873cef6e56",
+      "design_group": "70873cef6e56",
+      "kana_id": 40,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWLuoDanTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWMaoShuaTi-Bold",
+      "family": "YW MaoShuaTi Bold",
+      "path": "fonts/攸望毛刷体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "34e582154f90",
+      "design_group": "34e582154f90",
+      "kana_id": 41,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWMaoShuaTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWMiaoWuCSB-Regular",
+      "family": "YW MiaoWuCSB Regular",
+      "path": "fonts/攸望喵呜CSB-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "c552638e7952",
+      "design_group": "c552638e7952",
+      "kana_id": 42,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWMiaoWuCSB-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWPOP1-Bold",
+      "family": "YW POP1 Bold",
+      "path": "fonts/攸望POP1-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "7dc688ee461b",
+      "design_group": "7dc688ee461b",
+      "kana_id": 43,
+      "design_group_size": 2,
+      "design_group_members": [
+        "YWPOP1-Bold",
+        "YWPOP1-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWPOP1-Regular",
+      "family": "YW POP1 Regular",
+      "path": "fonts/攸望POP1-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "7dc688ee461b",
+      "design_group": "7dc688ee461b",
+      "kana_id": 44,
+      "design_group_size": 2,
+      "design_group_members": [
+        "YWPOP1-Bold",
+        "YWPOP1-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWPOP2-Bold",
+      "family": "YW POP2 Bold",
+      "path": "fonts/攸望POP2-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "42137baea480",
+      "design_group": "42137baea480",
+      "kana_id": 45,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWPOP2-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWPOP3-Heavy",
+      "family": "YW POP3  Heavy",
+      "path": "fonts/攸望POP3-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "b3c204f93113",
+      "design_group": "b3c204f93113",
+      "kana_id": 46,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWPOP3-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWQingYinTi-Heavy",
+      "family": "YW QingYinTi Heavy",
+      "path": "fonts/攸望轻吟体-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "eeb290390634",
+      "design_group": "eeb290390634",
+      "kana_id": 47,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWQingYinTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWQingYinTi-Medium",
+      "family": "YW QingYinTi Medium",
+      "path": "fonts/攸望轻吟体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "cb92b45e0e6d",
+      "design_group": "cb92b45e0e6d",
+      "kana_id": 48,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWQingYinTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSenYongDiao-Bold",
+      "family": "YW SenYongDiao Bold",
+      "path": "fonts/攸望森咏调-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "9a2818339351",
+      "design_group": "9a2818339351",
+      "kana_id": 49,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSenYongDiao-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSenYongDiao-Regular",
+      "family": "YW SenYongDiao Regular",
+      "path": "fonts/攸望森咏调-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "236bc4a386b8",
+      "design_group": "236bc4a386b8",
+      "kana_id": 50,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSenYongDiao-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShaoEr-Bold",
+      "family": "YW ShaoEr Bold",
+      "path": "fonts/攸望少儿-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "b35261fe5e43",
+      "design_group": "b35261fe5e43",
+      "kana_id": 51,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShaoEr-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShaoNvTi-Light",
+      "family": "YW ShaoNvTi Light",
+      "path": "fonts/攸望少女体-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "7db7f563dc75",
+      "design_group": "7db7f563dc75",
+      "kana_id": 52,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShaoNvTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShaoNvTi-Regular",
+      "family": "YW ShaoNvTi Regular",
+      "path": "fonts/攸望少女体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "e37ed7df8b6d",
+      "design_group": "e37ed7df8b6d",
+      "kana_id": 53,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShaoNvTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShenMiTi-Bold",
+      "family": "YW ShenMiTi Bold",
+      "path": "fonts/攸望神秘体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "a15f8f1fe643",
+      "design_group": "a15f8f1fe643",
+      "kana_id": 54,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShenMiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShenMiTi-Regular",
+      "family": "YW ShenMiTi Regular",
+      "path": "fonts/攸望神秘体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "aac9c876cf26",
+      "design_group": "aac9c876cf26",
+      "kana_id": 55,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShenMiTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShiYiTi-Medium",
+      "family": "YW ShiYiTi Medium",
+      "path": "fonts/攸望饰艺体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "32bb79399492",
+      "design_group": "32bb79399492",
+      "kana_id": 56,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShiYiTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWShuQinTi-Regular",
+      "family": "YW ShuQinTi Regular",
+      "path": "fonts/攸望竖琴体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "8b38ca11c446",
+      "design_group": "8b38ca11c446",
+      "kana_id": 57,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWShuQinTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Bold",
+      "family": "YW SongTi Bold",
+      "path": "fonts/攸望宋体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "f70bdef96bdf",
+      "design_group": "f70bdef96bdf",
+      "kana_id": 58,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Heavy",
+      "family": "YW SongTi Heavy",
+      "path": "fonts/攸望宋体-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c1bba0323ba5",
+      "design_group": "c1bba0323ba5",
+      "kana_id": 59,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Light",
+      "family": "YW SongTi Light",
+      "path": "fonts/攸望宋体-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "ec99c2fa07c7",
+      "design_group": "ec99c2fa07c7",
+      "kana_id": 60,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Medium",
+      "family": "YW SongTi Medium",
+      "path": "fonts/攸望宋体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "98add6a592de",
+      "design_group": "98add6a592de",
+      "kana_id": 61,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Regular",
+      "family": "YW SongTi Regular",
+      "path": "fonts/攸望宋体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "71cbfe62a632",
+      "design_group": "71cbfe62a632",
+      "kana_id": 62,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWSongTi-Ultra",
+      "family": "YW SongTi Ultra",
+      "path": "fonts/攸望宋体-超特粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "2d2a849158fe",
+      "design_group": "2d2a849158fe",
+      "kana_id": 63,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWSongTi-Ultra"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWTaoTi-Bold",
+      "family": "YW TaoTi Bold",
+      "path": "fonts/攸望桃体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "d475bd0b4c81",
+      "design_group": "d475bd0b4c81",
+      "kana_id": 64,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWTaoTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWXiangSuTi-Bold",
+      "family": "YW XiangSuTi Regular",
+      "path": "fonts/攸望像素体-粗-12PX（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "763b4e7ad7f4",
+      "design_group": "763b4e7ad7f4",
+      "kana_id": 65,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWXiangSuTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWXiangSuTi-Regular",
+      "family": "YW XiangSuTi Regular",
+      "path": "fonts/攸望像素体-准-16PX（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "d1ae0aa1c007",
+      "design_group": "d1ae0aa1c007",
+      "kana_id": 66,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWXiangSuTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWXuFengTi-Regular",
+      "family": "YW XuFengTi Regular",
+      "path": "fonts/攸望絮风体-准（简繁-AI）3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "613fb7027d74",
+      "design_group": "613fb7027d74",
+      "kana_id": 67,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWXuFengTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaShiHei-Bold",
+      "family": "YW YaShiHei Bold",
+      "path": "fonts/攸望雅士黑-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "55ca7bbf1c80",
+      "design_group": "55ca7bbf1c80",
+      "kana_id": 68,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaShiHei-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaShiHei-Medium",
+      "family": "YW YaShiHei Medium",
+      "path": "fonts/攸望雅士黑-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "8ef4a8b8cd56",
+      "design_group": "8ef4a8b8cd56",
+      "kana_id": 69,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaShiHei-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaShiHei-Regular",
+      "family": "YW YaShiHei Regular",
+      "path": "fonts/攸望雅士黑-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "3a25125b3704",
+      "design_group": "3a25125b3704",
+      "kana_id": 70,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaShiHei-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaSongTi-Bold",
+      "family": "YW YaSongTi Bold",
+      "path": "fonts/攸望雅宋体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "560d3bcc9dc5",
+      "design_group": "560d3bcc9dc5",
+      "kana_id": 71,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaSongTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaSongTi-Medium",
+      "family": "YW YaSongTi Medium",
+      "path": "fonts/攸望雅宋体-中（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "5c78494f8ee5",
+      "design_group": "5c78494f8ee5",
+      "kana_id": 72,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaSongTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaSongTi-Regular",
+      "family": "YW YaSongTi Regular",
+      "path": "fonts/攸望雅宋体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "fe269f1b72d1",
+      "design_group": "fe269f1b72d1",
+      "kana_id": 73,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaSongTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaoYangT-Regular",
+      "family": "YW YaoYangTi Regular",
+      "path": "fonts/攸望摇扬体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "1792e9a7b9ad",
+      "design_group": "1792e9a7b9ad",
+      "kana_id": 74,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaoYangT-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYaoYangTiBold-Bold",
+      "family": "YW YaoYangTi Bold",
+      "path": "fonts/攸望摇扬体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "db100c571799",
+      "design_group": "db100c571799",
+      "kana_id": 75,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYaoYangTiBold-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYouQuTi-Regular",
+      "family": "YW YouQuTi Regular",
+      "path": "fonts/攸望游趣体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 86,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 176,
+      "design_hash": "6643e989748e",
+      "design_group": "6643e989748e",
+      "kana_id": 76,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYouQuTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-Bold",
+      "family": "YW YuanTi Heavy",
+      "path": "fonts/攸望圆体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c2b1127d70ce",
+      "design_group": "c2b1127d70ce",
+      "kana_id": 77,
+      "design_group_size": 5,
+      "design_group_members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-Heavy",
+      "family": "YW YuanTi Heavy",
+      "path": "fonts/攸望圆体-超粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c2b1127d70ce",
+      "design_group": "c2b1127d70ce",
+      "kana_id": 78,
+      "design_group_size": 5,
+      "design_group_members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-Light",
+      "family": "YW YuanTi Light",
+      "path": "fonts/攸望圆体-细（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "abde9d2db20d",
+      "design_group": "abde9d2db20d",
+      "kana_id": 79,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWYuanTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-Medium",
+      "family": "YW YuanTi Medium",
+      "path": "fonts/攸望圆体-中（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c2b1127d70ce",
+      "design_group": "c2b1127d70ce",
+      "kana_id": 80,
+      "design_group_size": 5,
+      "design_group_members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-Regular",
+      "family": "YW YuanTi Regular",
+      "path": "fonts/攸望圆体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c2b1127d70ce",
+      "design_group": "c2b1127d70ce",
+      "kana_id": 81,
+      "design_group_size": 5,
+      "design_group_members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWYuanTi-SemiBold",
+      "family": "YW YuanTi SemiBold",
+      "path": "fonts/攸望圆体-中粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c2b1127d70ce",
+      "design_group": "c2b1127d70ce",
+      "kana_id": 82,
+      "design_group_size": 5,
+      "design_group_members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhenZhuTi-Regular",
+      "family": "YW ZhenZhuTi Regular",
+      "path": "fonts/攸望珍珠体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "84a2c4d8200e",
+      "design_group": "84a2c4d8200e",
+      "kana_id": 83,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhenZhuTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuDaiTi-Heavy",
+      "family": "YW ZhuDaiTi Heavy",
+      "path": "fonts/攸望竹带体-超粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "71ae6eb55c6e",
+      "design_group": "71ae6eb55c6e",
+      "kana_id": 84,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuDaiTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuDaiTi-Medium",
+      "family": "YW ZhuDaiTi Medium",
+      "path": "fonts/攸望竹带体-中（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "c3e20b460443",
+      "design_group": "c3e20b460443",
+      "kana_id": 85,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuDaiTi-Medium"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuDaiTi-Regular",
+      "family": "YW ZhuDaiTi Regular",
+      "path": "fonts/攸望竹带体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "48078f4bdcc4",
+      "design_group": "48078f4bdcc4",
+      "kana_id": 86,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuDaiTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuTi-Bold",
+      "family": "YW ZhuTi Bold",
+      "path": "fonts/攸望竹体-粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "f77e31f9f198",
+      "design_group": "f77e31f9f198",
+      "kana_id": 87,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuTi-Heavy",
+      "family": "YW ZhuTi Heavy",
+      "path": "fonts/攸望竹体-超粗（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "cb2f86faeca9",
+      "design_group": "cb2f86faeca9",
+      "kana_id": 88,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuTi-Heavy"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuTi-Light",
+      "family": "YW ZhuTi Light",
+      "path": "fonts/攸望竹体-细（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "314f16e81817",
+      "design_group": "314f16e81817",
+      "kana_id": 89,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuTi-Light"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZhuTi-Regular",
+      "family": "YW ZhuTi Regular",
+      "path": "fonts/攸望竹体-准（简繁-AI）V3.2.ttf",
+      "face": 0,
+      "n_hira": 84,
+      "n_kata": 90,
+      "has_kana": true,
+      "kana_total": 174,
+      "design_hash": "0c9242741ab9",
+      "design_group": "0c9242741ab9",
+      "kana_id": 90,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZhuTi-Regular"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZongYiTi-Bold",
+      "family": "YW ZongYiTi Bold",
+      "path": "fonts/攸望综艺体-粗（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "8146622e3bfb",
+      "design_group": "8146622e3bfb",
+      "kana_id": 91,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZongYiTi-Bold"
+      ]
+    },
+    {
+      "source": "local93",
+      "postscript": "YWZongYiTi-Regular",
+      "family": "YW ZongYiTi Regular",
+      "path": "fonts/攸望综艺体-准（简繁）V3.2.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "15945960ee3d",
+      "design_group": "15945960ee3d",
+      "kana_id": 92,
+      "design_group_size": 1,
+      "design_group_members": [
+        "YWZongYiTi-Regular"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "FZY4K",
+      "family": "FZY4K",
+      "path": "fonts/FZY4K.TTF",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "81a3d63d0070",
+      "design_group": "81a3d63d0070",
+      "kana_id": 93,
+      "design_group_size": 1,
+      "design_group_members": [
+        "FZY4K"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情POP3體W12v1.0",
+      "family": "熱情POP3體W12v1.0",
+      "path": "fonts/熱情POP3體W12v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "9f8ef7175233",
+      "design_group": "9f8ef7175233",
+      "kana_id": 94,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情POP3體W12v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情中圓體v1.0",
+      "family": "熱情中圓體v1.0",
+      "path": "fonts/熱情中圓體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "207791bd052b",
+      "design_group": "207791bd052b",
+      "kana_id": 95,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情中圓體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情剪紙GBKv1.0",
+      "family": "熱情剪紙GBKv1.0",
+      "path": "fonts/熱情剪紙GBKv1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "3aad52c24d4b",
+      "design_group": "3aad52c24d4b",
+      "kana_id": 96,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情剪紙GBKv1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情勘亭流體v1.0",
+      "family": "熱情勘亭流體v1.0",
+      "path": "fonts/熱情勘亭流體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "8581642f694a",
+      "design_group": "8581642f694a",
+      "kana_id": 97,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情勘亭流體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情古印體v1.0",
+      "family": "熱情古印體v1.0",
+      "path": "fonts/熱情古印體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "1bac4ecfc593",
+      "design_group": "1bac4ecfc593",
+      "kana_id": 98,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情古印體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情少女體W5v1.0",
+      "family": "熱情少女體W5v1.0",
+      "path": "fonts/熱情少女體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "c3b20367cc56",
+      "design_group": "c3b20367cc56",
+      "kana_id": 99,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情少女體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情布丁體v1.0",
+      "family": "熱情布丁體v1.0",
+      "path": "fonts/熱情布丁體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "1928def69f48",
+      "design_group": "1928def69f48",
+      "kana_id": 100,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情布丁體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情平劇體W7v1.0",
+      "family": "熱情平劇體W7v1.0",
+      "path": "fonts/熱情平劇體W7v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "bbc5e225bbff",
+      "design_group": "bbc5e225bbff",
+      "kana_id": 101,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情平劇體W7v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情方圓體W7v1.0",
+      "family": "熱情方圓體W7v1.0",
+      "path": "fonts/熱情方圓體W7v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "66afaad771b1",
+      "design_group": "66afaad771b1",
+      "kana_id": 102,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情方圓體W7v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情流隸體W5v1.0",
+      "family": "熱情流隸體W5v1.0",
+      "path": "fonts/熱情流隸體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "862f64c59d29",
+      "design_group": "862f64c59d29",
+      "kana_id": 103,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情流隸體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情海報體W9v1.0",
+      "family": "熱情海報體W9v1.0",
+      "path": "fonts/熱情海報體W9v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "a15e13dc4aae",
+      "design_group": "a15e13dc4aae",
+      "kana_id": 104,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情海報體W9v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情淡古印v1.0",
+      "family": "熱情淡古印v1.0",
+      "path": "fonts/熱情淡古印v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "a7eab2688102",
+      "design_group": "a7eab2688102",
+      "kana_id": 105,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情淡古印v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情漆隸體W5v1.0",
+      "family": "熱情漆隸體W5v1.0",
+      "path": "fonts/熱情漆隸體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "2dbc045a0b5e",
+      "design_group": "2dbc045a0b5e",
+      "kana_id": 106,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情漆隸體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情特圓體v1.0",
+      "family": "熱情特圓體v1.0",
+      "path": "fonts/熱情特圓體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "fec5eb499e8b",
+      "design_group": "fec5eb499e8b",
+      "kana_id": 107,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情特圓體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情石碑體v1.0",
+      "family": "熱情石碑體v1.0",
+      "path": "fonts/熱情石碑體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "18297e3fe841",
+      "design_group": "18297e3fe841",
+      "kana_id": 108,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情石碑體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情硬黑體W7v1.0",
+      "family": "熱情硬黑體W7v1.0",
+      "path": "fonts/熱情硬黑體W7v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "25a996ea7620",
+      "design_group": "25a996ea7620",
+      "kana_id": 109,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情硬黑體W7v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情竹風體W5v1.0",
+      "family": "熱情竹風體W5v1.0",
+      "path": "fonts/熱情竹風體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "a21eeeb4b860",
+      "design_group": "a21eeeb4b860",
+      "kana_id": 110,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情竹風體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情粗圓體v1.0",
+      "family": "熱情粗圓體v1.0",
+      "path": "fonts/熱情粗圓體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "3b52bd532e45",
+      "design_group": "3b52bd532e45",
+      "kana_id": 111,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情粗圓體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情粗黑體v1.0",
+      "family": "熱情粗黑體v1.0",
+      "path": "fonts/熱情粗黑體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "4099ee47ed0b",
+      "design_group": "4099ee47ed0b",
+      "kana_id": 112,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情粗黑體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情綜藝體W5v1.0",
+      "family": "熱情綜藝體W5v1.0",
+      "path": "fonts/熱情綜藝體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "f56e7239fb0f",
+      "design_group": "f56e7239fb0f",
+      "kana_id": 113,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情綜藝體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情行楷體W5v1.0",
+      "family": "熱情行楷體W5v1.0",
+      "path": "fonts/熱情行楷體W5v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "9dc24c9ee8c8",
+      "design_group": "9dc24c9ee8c8",
+      "kana_id": 114,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情行楷體W5v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情超明體v1.0",
+      "family": "熱情超明體v1.0",
+      "path": "fonts/熱情超明體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "4491d820daff",
+      "design_group": "4491d820daff",
+      "kana_id": 115,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情超明體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情超楷體v1.0",
+      "family": "熱情超楷體v1.0",
+      "path": "fonts/熱情超楷體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "5b4c71d69aa3",
+      "design_group": "5b4c71d69aa3",
+      "kana_id": 116,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情超楷體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情雅宋體v1.0",
+      "family": "熱情雅宋體v1.0",
+      "path": "fonts/熱情雅宋體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "765c5642297f",
+      "design_group": "765c5642297f",
+      "kana_id": 117,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情雅宋體v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情雅藝體W6v1.0",
+      "family": "熱情雅藝體W6v1.0",
+      "path": "fonts/熱情雅藝體W6v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "3531f96257c3",
+      "design_group": "3531f96257c3",
+      "kana_id": 118,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情雅藝體W6v1.0"
+      ]
+    },
+    {
+      "source": "external",
+      "postscript": "熱情顏楷體v1.0",
+      "family": "熱情顏楷體v1.0",
+      "path": "fonts/熱情顏楷體v1.0.ttf",
+      "face": 0,
+      "n_hira": 83,
+      "n_kata": 86,
+      "has_kana": true,
+      "kana_total": 169,
+      "design_hash": "bd7d69882f02",
+      "design_group": "bd7d69882f02",
+      "kana_id": 119,
+      "design_group_size": 1,
+      "design_group_members": [
+        "熱情顏楷體v1.0"
+      ]
+    }
+  ]
+}

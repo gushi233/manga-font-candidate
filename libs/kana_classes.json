@@ -1,0 +1,1396 @@
+{
+  "n_classes": 115,
+  "classes": [
+    {
+      "slot": 0,
+      "design_group": "e0ffb240b8e9",
+      "postscript": "YWBaiDiDiao-Bold",
+      "members": [
+        "YWBaiDiDiao-Bold"
+      ],
+      "kana_ids": [
+        0
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 1,
+      "design_group": "291b92407dfc",
+      "postscript": "YWBaoNuTi-Medium",
+      "members": [
+        "YWBaoNuTi-Medium"
+      ],
+      "kana_ids": [
+        1
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 2,
+      "design_group": "8763168f8fc8",
+      "postscript": "YWBoBoHei-Bold",
+      "members": [
+        "YWBoBoHei-Bold"
+      ],
+      "kana_ids": [
+        2
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 3,
+      "design_group": "cc6da0c10208",
+      "postscript": "YWChunTianGongYi-Bold",
+      "members": [
+        "YWChunTianGongYi-Bold"
+      ],
+      "kana_ids": [
+        3
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 4,
+      "design_group": "f62a63973df3",
+      "postscript": "YWDanGuYin-Medium",
+      "members": [
+        "YWDanGuYin-Medium"
+      ],
+      "kana_ids": [
+        4
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 5,
+      "design_group": "afe1d483edb1",
+      "postscript": "YWDianYiTi-Medium",
+      "members": [
+        "YWDianYiTi-Medium"
+      ],
+      "kana_ids": [
+        5
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 6,
+      "design_group": "6579988da54f",
+      "postscript": "YWDouDouTi-Regular",
+      "members": [
+        "YWDouDouTi-Regular"
+      ],
+      "kana_ids": [
+        6
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 7,
+      "design_group": "4ba13b44a154",
+      "postscript": "YWFangFangYuanTi-Regular",
+      "members": [
+        "YWFangFangYuanTi-Regular"
+      ],
+      "kana_ids": [
+        7
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 8,
+      "design_group": "ef8fc3bbc3d9",
+      "postscript": "YWFangYuanTi-Medium",
+      "members": [
+        "YWFangYuanTi-Medium"
+      ],
+      "kana_ids": [
+        8
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 9,
+      "design_group": "54972d1320c9",
+      "postscript": "YWGuJinZi-Bold",
+      "members": [
+        "YWGuJinZi-Bold"
+      ],
+      "kana_ids": [
+        9
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 10,
+      "design_group": "b88445fa8485",
+      "postscript": "YWHaiBaoTi-Bold",
+      "members": [
+        "YWHaiBaoTi-Bold"
+      ],
+      "kana_ids": [
+        10
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 11,
+      "design_group": "44c0bcf62677",
+      "postscript": "YWHaiBaoTi-Heavy",
+      "members": [
+        "YWHaiBaoTi-Heavy"
+      ],
+      "kana_ids": [
+        11
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 12,
+      "design_group": "4a91b1a1a946",
+      "postscript": "YWHeiDiDiao-Bold",
+      "members": [
+        "YWHeiDiDiao-Bold"
+      ],
+      "kana_ids": [
+        12
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 13,
+      "design_group": "c3b5c61fb45a",
+      "postscript": "YWHeiTI-Medium",
+      "members": [
+        "YWHeiTI-Medium"
+      ],
+      "kana_ids": [
+        13
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 14,
+      "design_group": "8af46bdd8daf",
+      "postscript": "YWHeiTi-Bold",
+      "members": [
+        "YWHeiTi-Bold"
+      ],
+      "kana_ids": [
+        14
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 15,
+      "design_group": "434ff12f1c4c",
+      "postscript": "YWHeiTi-ExtraHeavy",
+      "members": [
+        "YWHeiTi-ExtraHeavy"
+      ],
+      "kana_ids": [
+        15
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 16,
+      "design_group": "70cee7cbaee8",
+      "postscript": "YWHeiTi-Heavy",
+      "members": [
+        "YWHeiTi-Heavy"
+      ],
+      "kana_ids": [
+        16
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 17,
+      "design_group": "7b5c4c0876dc",
+      "postscript": "YWHeiTi-Light",
+      "members": [
+        "YWHeiTi-Light"
+      ],
+      "kana_ids": [
+        17
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 18,
+      "design_group": "54ecffe8f56c",
+      "postscript": "YWHeiTi-Regular",
+      "members": [
+        "YWHeiTi-Regular"
+      ],
+      "kana_ids": [
+        18
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 19,
+      "design_group": "26ae3a627f2c",
+      "postscript": "YWHeiTi-SemiBold",
+      "members": [
+        "YWHeiTi-SemiBold"
+      ],
+      "kana_ids": [
+        19
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 20,
+      "design_group": "9b0d0d2bf7b2",
+      "postscript": "YWHeiZhongTi-Bold",
+      "members": [
+        "YWHeiZhongTi-Bold"
+      ],
+      "kana_ids": [
+        20
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 21,
+      "design_group": "53fab9ab6d05",
+      "postscript": "YWJiangYuanTi-Bold",
+      "members": [
+        "YWJiangYuanTi-Bold"
+      ],
+      "kana_ids": [
+        21
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 22,
+      "design_group": "fcdeae093048",
+      "postscript": "YWJiaoKeShu-Bold",
+      "members": [
+        "YWJiaoKeShu-Bold"
+      ],
+      "kana_ids": [
+        22
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 23,
+      "design_group": "57a24c8988bd",
+      "postscript": "YWJiaoKeShu-Light",
+      "members": [
+        "YWJiaoKeShu-Light"
+      ],
+      "kana_ids": [
+        23
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 24,
+      "design_group": "23b85c8f9d91",
+      "postscript": "YWJiaoKeShu-Regular",
+      "members": [
+        "YWJiaoKeShu-Regular"
+      ],
+      "kana_ids": [
+        24
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 25,
+      "design_group": "80fd769705d2",
+      "postscript": "YWJiaoMinTi-Bold",
+      "members": [
+        "YWJiaoMinTi-Bold"
+      ],
+      "kana_ids": [
+        25
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 26,
+      "design_group": "94582d5a094d",
+      "postscript": "YWJiaoMinTi-DemiBold",
+      "members": [
+        "YWJiaoMinTi-DemiBold"
+      ],
+      "kana_ids": [
+        26
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 27,
+      "design_group": "5db3958dd642",
+      "postscript": "YWJiaoMinTi-Light",
+      "members": [
+        "YWJiaoMinTi-Light"
+      ],
+      "kana_ids": [
+        27
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 28,
+      "design_group": "2bc0b144658e",
+      "postscript": "YWJiaoMinTi-Regular",
+      "members": [
+        "YWJiaoMinTi-Regular"
+      ],
+      "kana_ids": [
+        28
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 29,
+      "design_group": "0cf10b53dd15",
+      "postscript": "YWJieXingTi-Regular",
+      "members": [
+        "YWJieXingTi-Regular"
+      ],
+      "kana_ids": [
+        29
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 30,
+      "design_group": "b064527a1359",
+      "postscript": "YWKaiShuTi-Bold",
+      "members": [
+        "YWKaiShuTi-Bold"
+      ],
+      "kana_ids": [
+        30
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 31,
+      "design_group": "5f13a15a8256",
+      "postscript": "YWKaiTi-Bold",
+      "members": [
+        "YWKaiTi-Bold"
+      ],
+      "kana_ids": [
+        31
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 32,
+      "design_group": "f43a9f974726",
+      "postscript": "YWKaiTi-Light",
+      "members": [
+        "YWKaiTi-Light"
+      ],
+      "kana_ids": [
+        32
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 33,
+      "design_group": "96650cbad9f4",
+      "postscript": "YWKaiTi-Medium",
+      "members": [
+        "YWKaiTi-Medium"
+      ],
+      "kana_ids": [
+        33
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 34,
+      "design_group": "d8a3e3e50050",
+      "postscript": "YWKaiTi-Regular",
+      "members": [
+        "YWKaiTi-Regular"
+      ],
+      "kana_ids": [
+        34
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 35,
+      "design_group": "13f04aa43a1b",
+      "postscript": "YWKanTingLiu-Bold",
+      "members": [
+        "YWKanTingLiu-Bold"
+      ],
+      "kana_ids": [
+        35
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 36,
+      "design_group": "c2e38a85800d",
+      "postscript": "YWLeiGuiTi-Bold",
+      "members": [
+        "YWLeiGuiTi-Bold"
+      ],
+      "kana_ids": [
+        36
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 37,
+      "design_group": "40616dac0197",
+      "postscript": "YWLiLiTi-Bold",
+      "members": [
+        "YWLiLiTi-Bold"
+      ],
+      "kana_ids": [
+        37
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 38,
+      "design_group": "fab4b61cb199",
+      "postscript": "YWLiuLiTi-Medium",
+      "members": [
+        "YWLiuLiTi-Medium"
+      ],
+      "kana_ids": [
+        38
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 39,
+      "design_group": "f92b7c2995fe",
+      "postscript": "YWLongZhuTi-Medium",
+      "members": [
+        "YWLongZhuTi-Medium"
+      ],
+      "kana_ids": [
+        39
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 40,
+      "design_group": "70873cef6e56",
+      "postscript": "YWLuoDanTi-Bold",
+      "members": [
+        "YWLuoDanTi-Bold"
+      ],
+      "kana_ids": [
+        40
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 41,
+      "design_group": "34e582154f90",
+      "postscript": "YWMaoShuaTi-Bold",
+      "members": [
+        "YWMaoShuaTi-Bold"
+      ],
+      "kana_ids": [
+        41
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 42,
+      "design_group": "c552638e7952",
+      "postscript": "YWMiaoWuCSB-Regular",
+      "members": [
+        "YWMiaoWuCSB-Regular"
+      ],
+      "kana_ids": [
+        42
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 43,
+      "design_group": "7dc688ee461b",
+      "postscript": "YWPOP1-Bold",
+      "members": [
+        "YWPOP1-Bold",
+        "YWPOP1-Regular"
+      ],
+      "kana_ids": [
+        43,
+        44
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 44,
+      "design_group": "42137baea480",
+      "postscript": "YWPOP2-Bold",
+      "members": [
+        "YWPOP2-Bold"
+      ],
+      "kana_ids": [
+        45
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 45,
+      "design_group": "b3c204f93113",
+      "postscript": "YWPOP3-Heavy",
+      "members": [
+        "YWPOP3-Heavy"
+      ],
+      "kana_ids": [
+        46
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 46,
+      "design_group": "eeb290390634",
+      "postscript": "YWQingYinTi-Heavy",
+      "members": [
+        "YWQingYinTi-Heavy"
+      ],
+      "kana_ids": [
+        47
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 47,
+      "design_group": "cb92b45e0e6d",
+      "postscript": "YWQingYinTi-Medium",
+      "members": [
+        "YWQingYinTi-Medium"
+      ],
+      "kana_ids": [
+        48
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 48,
+      "design_group": "9a2818339351",
+      "postscript": "YWSenYongDiao-Bold",
+      "members": [
+        "YWSenYongDiao-Bold"
+      ],
+      "kana_ids": [
+        49
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 49,
+      "design_group": "236bc4a386b8",
+      "postscript": "YWSenYongDiao-Regular",
+      "members": [
+        "YWSenYongDiao-Regular"
+      ],
+      "kana_ids": [
+        50
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 50,
+      "design_group": "b35261fe5e43",
+      "postscript": "YWShaoEr-Bold",
+      "members": [
+        "YWShaoEr-Bold"
+      ],
+      "kana_ids": [
+        51
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 51,
+      "design_group": "7db7f563dc75",
+      "postscript": "YWShaoNvTi-Light",
+      "members": [
+        "YWShaoNvTi-Light"
+      ],
+      "kana_ids": [
+        52
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 52,
+      "design_group": "e37ed7df8b6d",
+      "postscript": "YWShaoNvTi-Regular",
+      "members": [
+        "YWShaoNvTi-Regular"
+      ],
+      "kana_ids": [
+        53
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 53,
+      "design_group": "a15f8f1fe643",
+      "postscript": "YWShenMiTi-Bold",
+      "members": [
+        "YWShenMiTi-Bold"
+      ],
+      "kana_ids": [
+        54
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 54,
+      "design_group": "aac9c876cf26",
+      "postscript": "YWShenMiTi-Regular",
+      "members": [
+        "YWShenMiTi-Regular"
+      ],
+      "kana_ids": [
+        55
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 55,
+      "design_group": "32bb79399492",
+      "postscript": "YWShiYiTi-Medium",
+      "members": [
+        "YWShiYiTi-Medium"
+      ],
+      "kana_ids": [
+        56
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 56,
+      "design_group": "8b38ca11c446",
+      "postscript": "YWShuQinTi-Regular",
+      "members": [
+        "YWShuQinTi-Regular"
+      ],
+      "kana_ids": [
+        57
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 57,
+      "design_group": "f70bdef96bdf",
+      "postscript": "YWSongTi-Bold",
+      "members": [
+        "YWSongTi-Bold"
+      ],
+      "kana_ids": [
+        58
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 58,
+      "design_group": "c1bba0323ba5",
+      "postscript": "YWSongTi-Heavy",
+      "members": [
+        "YWSongTi-Heavy"
+      ],
+      "kana_ids": [
+        59
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 59,
+      "design_group": "ec99c2fa07c7",
+      "postscript": "YWSongTi-Light",
+      "members": [
+        "YWSongTi-Light"
+      ],
+      "kana_ids": [
+        60
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 60,
+      "design_group": "98add6a592de",
+      "postscript": "YWSongTi-Medium",
+      "members": [
+        "YWSongTi-Medium"
+      ],
+      "kana_ids": [
+        61
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 61,
+      "design_group": "71cbfe62a632",
+      "postscript": "YWSongTi-Regular",
+      "members": [
+        "YWSongTi-Regular"
+      ],
+      "kana_ids": [
+        62
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 62,
+      "design_group": "2d2a849158fe",
+      "postscript": "YWSongTi-Ultra",
+      "members": [
+        "YWSongTi-Ultra"
+      ],
+      "kana_ids": [
+        63
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 63,
+      "design_group": "d475bd0b4c81",
+      "postscript": "YWTaoTi-Bold",
+      "members": [
+        "YWTaoTi-Bold"
+      ],
+      "kana_ids": [
+        64
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 64,
+      "design_group": "763b4e7ad7f4",
+      "postscript": "YWXiangSuTi-Bold",
+      "members": [
+        "YWXiangSuTi-Bold"
+      ],
+      "kana_ids": [
+        65
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 65,
+      "design_group": "d1ae0aa1c007",
+      "postscript": "YWXiangSuTi-Regular",
+      "members": [
+        "YWXiangSuTi-Regular"
+      ],
+      "kana_ids": [
+        66
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 66,
+      "design_group": "613fb7027d74",
+      "postscript": "YWXuFengTi-Regular",
+      "members": [
+        "YWXuFengTi-Regular"
+      ],
+      "kana_ids": [
+        67
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 67,
+      "design_group": "55ca7bbf1c80",
+      "postscript": "YWYaShiHei-Bold",
+      "members": [
+        "YWYaShiHei-Bold"
+      ],
+      "kana_ids": [
+        68
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 68,
+      "design_group": "8ef4a8b8cd56",
+      "postscript": "YWYaShiHei-Medium",
+      "members": [
+        "YWYaShiHei-Medium"
+      ],
+      "kana_ids": [
+        69
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 69,
+      "design_group": "3a25125b3704",
+      "postscript": "YWYaShiHei-Regular",
+      "members": [
+        "YWYaShiHei-Regular"
+      ],
+      "kana_ids": [
+        70
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 70,
+      "design_group": "560d3bcc9dc5",
+      "postscript": "YWYaSongTi-Bold",
+      "members": [
+        "YWYaSongTi-Bold"
+      ],
+      "kana_ids": [
+        71
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 71,
+      "design_group": "5c78494f8ee5",
+      "postscript": "YWYaSongTi-Medium",
+      "members": [
+        "YWYaSongTi-Medium"
+      ],
+      "kana_ids": [
+        72
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 72,
+      "design_group": "fe269f1b72d1",
+      "postscript": "YWYaSongTi-Regular",
+      "members": [
+        "YWYaSongTi-Regular"
+      ],
+      "kana_ids": [
+        73
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 73,
+      "design_group": "1792e9a7b9ad",
+      "postscript": "YWYaoYangT-Regular",
+      "members": [
+        "YWYaoYangT-Regular"
+      ],
+      "kana_ids": [
+        74
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 74,
+      "design_group": "db100c571799",
+      "postscript": "YWYaoYangTiBold-Bold",
+      "members": [
+        "YWYaoYangTiBold-Bold"
+      ],
+      "kana_ids": [
+        75
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 75,
+      "design_group": "6643e989748e",
+      "postscript": "YWYouQuTi-Regular",
+      "members": [
+        "YWYouQuTi-Regular"
+      ],
+      "kana_ids": [
+        76
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 76,
+      "design_group": "c2b1127d70ce",
+      "postscript": "YWYuanTi-Bold",
+      "members": [
+        "YWYuanTi-Bold",
+        "YWYuanTi-Heavy",
+        "YWYuanTi-Medium",
+        "YWYuanTi-Regular",
+        "YWYuanTi-SemiBold"
+      ],
+      "kana_ids": [
+        77,
+        78,
+        80,
+        81,
+        82
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 77,
+      "design_group": "abde9d2db20d",
+      "postscript": "YWYuanTi-Light",
+      "members": [
+        "YWYuanTi-Light"
+      ],
+      "kana_ids": [
+        79
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 78,
+      "design_group": "84a2c4d8200e",
+      "postscript": "YWZhenZhuTi-Regular",
+      "members": [
+        "YWZhenZhuTi-Regular"
+      ],
+      "kana_ids": [
+        83
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 79,
+      "design_group": "71ae6eb55c6e",
+      "postscript": "YWZhuDaiTi-Heavy",
+      "members": [
+        "YWZhuDaiTi-Heavy"
+      ],
+      "kana_ids": [
+        84
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 80,
+      "design_group": "c3e20b460443",
+      "postscript": "YWZhuDaiTi-Medium",
+      "members": [
+        "YWZhuDaiTi-Medium"
+      ],
+      "kana_ids": [
+        85
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 81,
+      "design_group": "48078f4bdcc4",
+      "postscript": "YWZhuDaiTi-Regular",
+      "members": [
+        "YWZhuDaiTi-Regular"
+      ],
+      "kana_ids": [
+        86
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 82,
+      "design_group": "f77e31f9f198",
+      "postscript": "YWZhuTi-Bold",
+      "members": [
+        "YWZhuTi-Bold"
+      ],
+      "kana_ids": [
+        87
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 83,
+      "design_group": "cb2f86faeca9",
+      "postscript": "YWZhuTi-Heavy",
+      "members": [
+        "YWZhuTi-Heavy"
+      ],
+      "kana_ids": [
+        88
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 84,
+      "design_group": "314f16e81817",
+      "postscript": "YWZhuTi-Light",
+      "members": [
+        "YWZhuTi-Light"
+      ],
+      "kana_ids": [
+        89
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 85,
+      "design_group": "0c9242741ab9",
+      "postscript": "YWZhuTi-Regular",
+      "members": [
+        "YWZhuTi-Regular"
+      ],
+      "kana_ids": [
+        90
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 86,
+      "design_group": "8146622e3bfb",
+      "postscript": "YWZongYiTi-Bold",
+      "members": [
+        "YWZongYiTi-Bold"
+      ],
+      "kana_ids": [
+        91
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 87,
+      "design_group": "15945960ee3d",
+      "postscript": "YWZongYiTi-Regular",
+      "members": [
+        "YWZongYiTi-Regular"
+      ],
+      "kana_ids": [
+        92
+      ],
+      "source": "local93"
+    },
+    {
+      "slot": 88,
+      "design_group": "81a3d63d0070",
+      "postscript": "FZY4K",
+      "members": [
+        "FZY4K"
+      ],
+      "kana_ids": [
+        93
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 89,
+      "design_group": "9f8ef7175233",
+      "postscript": "熱情POP3體W12v1.0",
+      "members": [
+        "熱情POP3體W12v1.0"
+      ],
+      "kana_ids": [
+        94
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 90,
+      "design_group": "207791bd052b",
+      "postscript": "熱情中圓體v1.0",
+      "members": [
+        "熱情中圓體v1.0"
+      ],
+      "kana_ids": [
+        95
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 91,
+      "design_group": "3aad52c24d4b",
+      "postscript": "熱情剪紙GBKv1.0",
+      "members": [
+        "熱情剪紙GBKv1.0"
+      ],
+      "kana_ids": [
+        96
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 92,
+      "design_group": "8581642f694a",
+      "postscript": "熱情勘亭流體v1.0",
+      "members": [
+        "熱情勘亭流體v1.0"
+      ],
+      "kana_ids": [
+        97
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 93,
+      "design_group": "1bac4ecfc593",
+      "postscript": "熱情古印體v1.0",
+      "members": [
+        "熱情古印體v1.0"
+      ],
+      "kana_ids": [
+        98
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 94,
+      "design_group": "c3b20367cc56",
+      "postscript": "熱情少女體W5v1.0",
+      "members": [
+        "熱情少女體W5v1.0"
+      ],
+      "kana_ids": [
+        99
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 95,
+      "design_group": "1928def69f48",
+      "postscript": "熱情布丁體v1.0",
+      "members": [
+        "熱情布丁體v1.0"
+      ],
+      "kana_ids": [
+        100
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 96,
+      "design_group": "bbc5e225bbff",
+      "postscript": "熱情平劇體W7v1.0",
+      "members": [
+        "熱情平劇體W7v1.0"
+      ],
+      "kana_ids": [
+        101
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 97,
+      "design_group": "66afaad771b1",
+      "postscript": "熱情方圓體W7v1.0",
+      "members": [
+        "熱情方圓體W7v1.0"
+      ],
+      "kana_ids": [
+        102
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 98,
+      "design_group": "862f64c59d29",
+      "postscript": "熱情流隸體W5v1.0",
+      "members": [
+        "熱情流隸體W5v1.0"
+      ],
+      "kana_ids": [
+        103
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 99,
+      "design_group": "a15e13dc4aae",
+      "postscript": "熱情海報體W9v1.0",
+      "members": [
+        "熱情海報體W9v1.0"
+      ],
+      "kana_ids": [
+        104
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 100,
+      "design_group": "a7eab2688102",
+      "postscript": "熱情淡古印v1.0",
+      "members": [
+        "熱情淡古印v1.0"
+      ],
+      "kana_ids": [
+        105
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 101,
+      "design_group": "2dbc045a0b5e",
+      "postscript": "熱情漆隸體W5v1.0",
+      "members": [
+        "熱情漆隸體W5v1.0"
+      ],
+      "kana_ids": [
+        106
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 102,
+      "design_group": "fec5eb499e8b",
+      "postscript": "熱情特圓體v1.0",
+      "members": [
+        "熱情特圓體v1.0"
+      ],
+      "kana_ids": [
+        107
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 103,
+      "design_group": "18297e3fe841",
+      "postscript": "熱情石碑體v1.0",
+      "members": [
+        "熱情石碑體v1.0"
+      ],
+      "kana_ids": [
+        108
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 104,
+      "design_group": "25a996ea7620",
+      "postscript": "熱情硬黑體W7v1.0",
+      "members": [
+        "熱情硬黑體W7v1.0"
+      ],
+      "kana_ids": [
+        109
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 105,
+      "design_group": "a21eeeb4b860",
+      "postscript": "熱情竹風體W5v1.0",
+      "members": [
+        "熱情竹風體W5v1.0"
+      ],
+      "kana_ids": [
+        110
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 106,
+      "design_group": "3b52bd532e45",
+      "postscript": "熱情粗圓體v1.0",
+      "members": [
+        "熱情粗圓體v1.0"
+      ],
+      "kana_ids": [
+        111
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 107,
+      "design_group": "4099ee47ed0b",
+      "postscript": "熱情粗黑體v1.0",
+      "members": [
+        "熱情粗黑體v1.0"
+      ],
+      "kana_ids": [
+        112
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 108,
+      "design_group": "f56e7239fb0f",
+      "postscript": "熱情綜藝體W5v1.0",
+      "members": [
+        "熱情綜藝體W5v1.0"
+      ],
+      "kana_ids": [
+        113
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 109,
+      "design_group": "9dc24c9ee8c8",
+      "postscript": "熱情行楷體W5v1.0",
+      "members": [
+        "熱情行楷體W5v1.0"
+      ],
+      "kana_ids": [
+        114
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 110,
+      "design_group": "4491d820daff",
+      "postscript": "熱情超明體v1.0",
+      "members": [
+        "熱情超明體v1.0"
+      ],
+      "kana_ids": [
+        115
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 111,
+      "design_group": "5b4c71d69aa3",
+      "postscript": "熱情超楷體v1.0",
+      "members": [
+        "熱情超楷體v1.0"
+      ],
+      "kana_ids": [
+        116
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 112,
+      "design_group": "765c5642297f",
+      "postscript": "熱情雅宋體v1.0",
+      "members": [
+        "熱情雅宋體v1.0"
+      ],
+      "kana_ids": [
+        117
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 113,
+      "design_group": "3531f96257c3",
+      "postscript": "熱情雅藝體W6v1.0",
+      "members": [
+        "熱情雅藝體W6v1.0"
+      ],
+      "kana_ids": [
+        118
+      ],
+      "source": "external"
+    },
+    {
+      "slot": 114,
+      "design_group": "bd7d69882f02",
+      "postscript": "熱情顏楷體v1.0",
+      "members": [
+        "熱情顏楷體v1.0"
+      ],
+      "kana_ids": [
+        119
+      ],
+      "source": "external"
+    }
+  ],
+  "n_fonts": 120
+}

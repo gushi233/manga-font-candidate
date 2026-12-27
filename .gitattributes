@@ -1,0 +1,9 @@
+# Preserve exact bytes on every platform so MANIFEST.sha256 stays verifiable.
+* -text
+
+# Model weights are stored directly as ordinary Git blobs in this repository.
+# All files are below GitHub's 100 MB single-file limit.
+*.pt -filter -diff -merge -text
+*.onnx -filter -diff -merge -text
+*.safetensors -filter -diff -merge -text
+*.png -filter -diff -merge -text

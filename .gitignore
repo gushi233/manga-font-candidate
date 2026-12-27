@@ -1,0 +1,14 @@
+# Local runtime outputs
+/out/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Fonts are staged locally for testing only. Their redistribution permissions
+# were not supplied with the original Asset; review them before publishing.
+/fonts/*.ttf
+/fonts/*.otf
+/fonts/*.ttc
+/fonts/*.otc
+!/fonts/README.md

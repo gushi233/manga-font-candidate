@@ -1,0 +1,8 @@
+# Tested with Python 3.14, torch 2.11.0+cu128, RTX 4070 12 GB.
+# Install a CUDA-enabled PyTorch build first; then install this file.
+torch>=2.1
+numpy>=1.26
+Pillow>=10.0
+safetensors>=0.4
+# Optional CPU backend for CharSpot (not used by the current CUDA pipeline):
+# onnxruntime>=1.17

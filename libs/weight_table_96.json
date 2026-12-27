@@ -1,0 +1,1697 @@
+{
+  "n_families": 53,
+  "n_multi_weight_families": 19,
+  "n_single_face_families": 34,
+  "slot2ps": {
+    "0": "YWShuQinTi-Regular",
+    "1": "YWJieXingTi-Regular",
+    "2": "YWHaiBaoTi-Bold",
+    "3": "YWSenYongDiao-Bold",
+    "4": "YWJiaoKeShu-Regular",
+    "5": "YWHeiTi-Regular",
+    "6": "YWSongTi-Bold",
+    "7": "YWKaiTi-Regular",
+    "8": "YWYuanTi-SemiBold",
+    "9": "YWPOP1-Regular",
+    "10": "YWShenMiTi-Regular",
+    "11": "YWZongYiTi-Regular",
+    "12": "YWKaiTi-Light",
+    "13": "YWQingYinTi-Heavy",
+    "14": "YWLiuLiTi-Medium",
+    "15": "YWYouQuTi-Regular",
+    "16": "YWHaiBaoTi-Heavy",
+    "17": "YWYaSongTi-Bold",
+    "18": "YWHeiTi-Light",
+    "19": "YWKanTingLiu-Bold",
+    "20": "YWChunTianGongYi-Bold",
+    "21": "YWJiaoKeShu-Light",
+    "22": "YWKaiTi-Bold",
+    "23": "YWYaSongTi-Regular",
+    "24": "YWFangYuanTi-Medium",
+    "25": "YWKaiTi-Medium",
+    "26": "YWJiangYuanTi-Bold",
+    "27": "YWShaoEr-Bold",
+    "28": "YWHeiDiDiao-Bold",
+    "29": "YWYuanTi-Regular",
+    "30": "YWGuJinZi-Bold",
+    "31": "YWHeiTi-ExtraHeavy",
+    "32": "YWKaiShuTi-Bold",
+    "33": "YWShaoNvTi-Light",
+    "34": "YWXiangSuTi-Bold",
+    "35": "YWZhuTi-Bold",
+    "36": "YWSongTi-Medium",
+    "37": "YWJiaoMinTi-Bold",
+    "38": "YWYuanTi-Medium",
+    "39": "YWYaoYangT-Regular",
+    "40": "YWYaSongTi-Medium",
+    "41": "YWYuanTi-Light",
+    "42": "YWMaoShuaTi-Bold",
+    "43": "YWDouDouTi-Regular",
+    "44": "YWZhuDaiTi-Heavy",
+    "45": "YWJiaoMinTi-Light",
+    "46": "YWZhuTi-Heavy",
+    "47": "YWSongTi-Regular",
+    "48": "YWZhuTi-Light",
+    "49": "YWFangFangYuanTi-Regular",
+    "50": "YWLuoDanTi-Bold",
+    "51": "YWZhuTi-Regular",
+    "52": "YWZhuDaiTi-Regular",
+    "53": "YWBaiDiDiao-Bold",
+    "54": "YWLiLiTi-Bold",
+    "55": "YWMiaoWuCSB-Regular",
+    "56": "YWPOP1-Bold",
+    "57": "YWYaShiHei-Medium",
+    "58": "YWDanGuYin-Medium",
+    "59": "YWDianYiTi-Medium",
+    "60": "YWSongTi-Ultra",
+    "61": "YWYaoYangTiBold-Bold",
+    "62": "YWShiYiTi-Medium",
+    "63": "YWJiaoKeShu-Bold",
+    "64": "YWLongZhuTi-Medium",
+    "65": "YWXuFengTi-Regular",
+    "66": "YWZhuDaiTi-Medium",
+    "67": "YWLeiGuiTi-Bold",
+    "68": "YWPOP3-Heavy",
+    "69": "YWShenMiTi-Bold",
+    "70": "YWShaoNvTi-Regular",
+    "71": "YWZhenZhuTi-Regular",
+    "72": "YWHeiTI-Medium",
+    "73": "YWXiangSuTi-Regular",
+    "74": "YWBaoNuTi-Medium",
+    "75": "YWPOP2-Bold",
+    "76": "YWJiaoMinTi-Regular",
+    "77": "YWHeiTi-Bold",
+    "78": "YWHeiTi-SemiBold",
+    "79": "YWTaoTi-Bold",
+    "80": "YWYuanTi-Heavy",
+    "81": "YWJiaoMinTi-DemiBold",
+    "82": "YWQingYinTi-Medium",
+    "83": "YWYuanTi-Bold",
+    "84": "YWBoBoHei-Bold",
+    "85": "YWHeiZhongTi-Bold",
+    "86": "YWSongTi-Heavy",
+    "87": "YWSenYongDiao-Regular",
+    "88": "YWSongTi-Light",
+    "89": "YWYaShiHei-Regular",
+    "90": "YWZongYiTi-Bold",
+    "91": "YWYaShiHei-Bold",
+    "92": "YWHeiTi-Heavy",
+    "93": "YWBaManTi-Bold",
+    "94": "YWLiZhiTi-Regular",
+    "95": "YWShaoNvTi-Medium"
+  },
+  "slot_family": [
+    39,
+    18,
+    11,
+    34,
+    16,
+    13,
+    40,
+    20,
+    48,
+    30,
+    37,
+    52,
+    20,
+    33,
+    24,
+    47,
+    11,
+    46,
+    13,
+    21,
+    4,
+    16,
+    20,
+    46,
+    9,
+    20,
+    15,
+    35,
+    12,
+    48,
+    10,
+    13,
+    19,
+    36,
+    42,
+    51,
+    40,
+    17,
+    48,
+    44,
+    46,
+    48,
+    28,
+    7,
+    50,
+    17,
+    51,
+    40,
+    51,
+    8,
+    27,
+    51,
+    50,
+    0,
+    23,
+    29,
+    30,
+    45,
+    5,
+    6,
+    40,
+    44,
+    38,
+    16,
+    26,
+    43,
+    50,
+    22,
+    32,
+    37,
+    36,
+    49,
+    13,
+    42,
+    2,
+    31,
+    17,
+    13,
+    13,
+    41,
+    48,
+    17,
+    33,
+    48,
+    3,
+    14,
+    40,
+    34,
+    40,
+    45,
+    52,
+    45,
+    13,
+    1,
+    25,
+    36
+  ],
+  "slot_weight_idx": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    3,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    6,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    5,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    4,
+    3,
+    0,
+    5,
+    2,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    1,
+    2,
+    5,
+    0,
+    0,
+    2
+  ],
+  "slot_n_weights": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    7,
+    6,
+    4,
+    6,
+    2,
+    2,
+    2,
+    4,
+    2,
+    1,
+    1,
+    2,
+    3,
+    7,
+    1,
+    1,
+    3,
+    4,
+    3,
+    1,
+    4,
+    1,
+    1,
+    1,
+    6,
+    1,
+    7,
+    1,
+    3,
+    2,
+    4,
+    6,
+    4,
+    6,
+    2,
+    3,
+    6,
+    1,
+    1,
+    3,
+    4,
+    4,
+    6,
+    4,
+    1,
+    1,
+    4,
+    3,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    6,
+    2,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    2,
+    3,
+    1,
+    7,
+    2,
+    1,
+    1,
+    4,
+    7,
+    7,
+    1,
+    6,
+    4,
+    2,
+    6,
+    1,
+    1,
+    6,
+    2,
+    6,
+    3,
+    2,
+    3,
+    7,
+    1,
+    1,
+    3
+  ],
+  "families": [
+    {
+      "family_id": 0,
+      "base": "ywbaididiao",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        53
+      ],
+      "members": [
+        {
+          "slot": 53,
+          "postscript": "YWBaiDiDiao-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 1,
+      "base": "ywbamanti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        93
+      ],
+      "members": [
+        {
+          "slot": 93,
+          "postscript": "YWBaManTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 2,
+      "base": "ywbaonuti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        74
+      ],
+      "members": [
+        {
+          "slot": 74,
+          "postscript": "YWBaoNuTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 3,
+      "base": "ywbobohei",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        84
+      ],
+      "members": [
+        {
+          "slot": 84,
+          "postscript": "YWBoBoHei-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 4,
+      "base": "ywchuntiangongyi",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        20
+      ],
+      "members": [
+        {
+          "slot": 20,
+          "postscript": "YWChunTianGongYi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 5,
+      "base": "ywdanguyin",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        58
+      ],
+      "members": [
+        {
+          "slot": 58,
+          "postscript": "YWDanGuYin-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 6,
+      "base": "ywdianyiti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        59
+      ],
+      "members": [
+        {
+          "slot": 59,
+          "postscript": "YWDianYiTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 7,
+      "base": "ywdoudouti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        43
+      ],
+      "members": [
+        {
+          "slot": 43,
+          "postscript": "YWDouDouTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 8,
+      "base": "ywfangfangyuanti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        49
+      ],
+      "members": [
+        {
+          "slot": 49,
+          "postscript": "YWFangFangYuanTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 9,
+      "base": "ywfangyuanti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        24
+      ],
+      "members": [
+        {
+          "slot": 24,
+          "postscript": "YWFangYuanTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 10,
+      "base": "ywgujinzi",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        30
+      ],
+      "members": [
+        {
+          "slot": 30,
+          "postscript": "YWGuJinZi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 11,
+      "base": "ywhaibaoti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        2,
+        16
+      ],
+      "members": [
+        {
+          "slot": 2,
+          "postscript": "YWHaiBaoTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        },
+        {
+          "slot": 16,
+          "postscript": "YWHaiBaoTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 12,
+      "base": "ywheididiao",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        28
+      ],
+      "members": [
+        {
+          "slot": 28,
+          "postscript": "YWHeiDiDiao-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 13,
+      "base": "ywheiti",
+      "n_weights": 7,
+      "multi_weight": true,
+      "slots": [
+        18,
+        5,
+        72,
+        78,
+        77,
+        92,
+        31
+      ],
+      "members": [
+        {
+          "slot": 18,
+          "postscript": "YWHeiTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 5,
+          "postscript": "YWHeiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 72,
+          "postscript": "YWHeiTI-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 2
+        },
+        {
+          "slot": 78,
+          "postscript": "YWHeiTi-SemiBold",
+          "weight": "SemiBold",
+          "weight_rank": 600,
+          "weight_idx": 3
+        },
+        {
+          "slot": 77,
+          "postscript": "YWHeiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 4
+        },
+        {
+          "slot": 92,
+          "postscript": "YWHeiTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 5
+        },
+        {
+          "slot": 31,
+          "postscript": "YWHeiTi-ExtraHeavy",
+          "weight": "ExtraHeavy",
+          "weight_rank": 950,
+          "weight_idx": 6
+        }
+      ]
+    },
+    {
+      "family_id": 14,
+      "base": "ywheizhongti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        85
+      ],
+      "members": [
+        {
+          "slot": 85,
+          "postscript": "YWHeiZhongTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 15,
+      "base": "ywjiangyuanti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        26
+      ],
+      "members": [
+        {
+          "slot": 26,
+          "postscript": "YWJiangYuanTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 16,
+      "base": "ywjiaokeshu",
+      "n_weights": 3,
+      "multi_weight": true,
+      "slots": [
+        21,
+        4,
+        63
+      ],
+      "members": [
+        {
+          "slot": 21,
+          "postscript": "YWJiaoKeShu-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 4,
+          "postscript": "YWJiaoKeShu-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 63,
+          "postscript": "YWJiaoKeShu-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 2
+        }
+      ]
+    },
+    {
+      "family_id": 17,
+      "base": "ywjiaominti",
+      "n_weights": 4,
+      "multi_weight": true,
+      "slots": [
+        45,
+        76,
+        81,
+        37
+      ],
+      "members": [
+        {
+          "slot": 45,
+          "postscript": "YWJiaoMinTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 76,
+          "postscript": "YWJiaoMinTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 81,
+          "postscript": "YWJiaoMinTi-DemiBold",
+          "weight": "DemiBold",
+          "weight_rank": 600,
+          "weight_idx": 2
+        },
+        {
+          "slot": 37,
+          "postscript": "YWJiaoMinTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 3
+        }
+      ]
+    },
+    {
+      "family_id": 18,
+      "base": "ywjiexingti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        1
+      ],
+      "members": [
+        {
+          "slot": 1,
+          "postscript": "YWJieXingTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 19,
+      "base": "ywkaishuti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        32
+      ],
+      "members": [
+        {
+          "slot": 32,
+          "postscript": "YWKaiShuTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 20,
+      "base": "ywkaiti",
+      "n_weights": 4,
+      "multi_weight": true,
+      "slots": [
+        12,
+        7,
+        25,
+        22
+      ],
+      "members": [
+        {
+          "slot": 12,
+          "postscript": "YWKaiTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 7,
+          "postscript": "YWKaiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 25,
+          "postscript": "YWKaiTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 2
+        },
+        {
+          "slot": 22,
+          "postscript": "YWKaiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 3
+        }
+      ]
+    },
+    {
+      "family_id": 21,
+      "base": "ywkantingliu",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        19
+      ],
+      "members": [
+        {
+          "slot": 19,
+          "postscript": "YWKanTingLiu-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 22,
+      "base": "ywleiguiti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        67
+      ],
+      "members": [
+        {
+          "slot": 67,
+          "postscript": "YWLeiGuiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 23,
+      "base": "ywliliti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        54
+      ],
+      "members": [
+        {
+          "slot": 54,
+          "postscript": "YWLiLiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 24,
+      "base": "ywliuliti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        14
+      ],
+      "members": [
+        {
+          "slot": 14,
+          "postscript": "YWLiuLiTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 25,
+      "base": "ywlizhiti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        94
+      ],
+      "members": [
+        {
+          "slot": 94,
+          "postscript": "YWLiZhiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 26,
+      "base": "ywlongzhuti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        64
+      ],
+      "members": [
+        {
+          "slot": 64,
+          "postscript": "YWLongZhuTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 27,
+      "base": "ywluodanti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        50
+      ],
+      "members": [
+        {
+          "slot": 50,
+          "postscript": "YWLuoDanTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 28,
+      "base": "ywmaoshuati",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        42
+      ],
+      "members": [
+        {
+          "slot": 42,
+          "postscript": "YWMaoShuaTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 29,
+      "base": "ywmiaowucsb",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        55
+      ],
+      "members": [
+        {
+          "slot": 55,
+          "postscript": "YWMiaoWuCSB-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 30,
+      "base": "ywpop1",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        9,
+        56
+      ],
+      "members": [
+        {
+          "slot": 9,
+          "postscript": "YWPOP1-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 56,
+          "postscript": "YWPOP1-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 31,
+      "base": "ywpop2",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        75
+      ],
+      "members": [
+        {
+          "slot": 75,
+          "postscript": "YWPOP2-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 32,
+      "base": "ywpop3",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        68
+      ],
+      "members": [
+        {
+          "slot": 68,
+          "postscript": "YWPOP3-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 33,
+      "base": "ywqingyinti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        82,
+        13
+      ],
+      "members": [
+        {
+          "slot": 82,
+          "postscript": "YWQingYinTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        },
+        {
+          "slot": 13,
+          "postscript": "YWQingYinTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 34,
+      "base": "ywsenyongdiao",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        87,
+        3
+      ],
+      "members": [
+        {
+          "slot": 87,
+          "postscript": "YWSenYongDiao-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 3,
+          "postscript": "YWSenYongDiao-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 35,
+      "base": "ywshaoer",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        27
+      ],
+      "members": [
+        {
+          "slot": 27,
+          "postscript": "YWShaoEr-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 36,
+      "base": "ywshaonvti",
+      "n_weights": 3,
+      "multi_weight": true,
+      "slots": [
+        33,
+        70,
+        95
+      ],
+      "members": [
+        {
+          "slot": 33,
+          "postscript": "YWShaoNvTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 70,
+          "postscript": "YWShaoNvTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 95,
+          "postscript": "YWShaoNvTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 2
+        }
+      ]
+    },
+    {
+      "family_id": 37,
+      "base": "ywshenmiti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        10,
+        69
+      ],
+      "members": [
+        {
+          "slot": 10,
+          "postscript": "YWShenMiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 69,
+          "postscript": "YWShenMiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 38,
+      "base": "ywshiyiti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        62
+      ],
+      "members": [
+        {
+          "slot": 62,
+          "postscript": "YWShiYiTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 39,
+      "base": "ywshuqinti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        0
+      ],
+      "members": [
+        {
+          "slot": 0,
+          "postscript": "YWShuQinTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 40,
+      "base": "ywsongti",
+      "n_weights": 6,
+      "multi_weight": true,
+      "slots": [
+        88,
+        47,
+        36,
+        6,
+        86,
+        60
+      ],
+      "members": [
+        {
+          "slot": 88,
+          "postscript": "YWSongTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 47,
+          "postscript": "YWSongTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 36,
+          "postscript": "YWSongTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 2
+        },
+        {
+          "slot": 6,
+          "postscript": "YWSongTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 3
+        },
+        {
+          "slot": 86,
+          "postscript": "YWSongTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 4
+        },
+        {
+          "slot": 60,
+          "postscript": "YWSongTi-Ultra",
+          "weight": "Ultra",
+          "weight_rank": 950,
+          "weight_idx": 5
+        }
+      ]
+    },
+    {
+      "family_id": 41,
+      "base": "ywtaoti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        79
+      ],
+      "members": [
+        {
+          "slot": 79,
+          "postscript": "YWTaoTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 42,
+      "base": "ywxiangsuti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        73,
+        34
+      ],
+      "members": [
+        {
+          "slot": 73,
+          "postscript": "YWXiangSuTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 34,
+          "postscript": "YWXiangSuTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 43,
+      "base": "ywxufengti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        65
+      ],
+      "members": [
+        {
+          "slot": 65,
+          "postscript": "YWXuFengTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 44,
+      "base": "ywyaoyangti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        39,
+        61
+      ],
+      "members": [
+        {
+          "slot": 39,
+          "postscript": "YWYaoYangT-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 61,
+          "postscript": "YWYaoYangTiBold-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    },
+    {
+      "family_id": 45,
+      "base": "ywyashihei",
+      "n_weights": 3,
+      "multi_weight": true,
+      "slots": [
+        89,
+        57,
+        91
+      ],
+      "members": [
+        {
+          "slot": 89,
+          "postscript": "YWYaShiHei-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 57,
+          "postscript": "YWYaShiHei-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 1
+        },
+        {
+          "slot": 91,
+          "postscript": "YWYaShiHei-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 2
+        }
+      ]
+    },
+    {
+      "family_id": 46,
+      "base": "ywyasongti",
+      "n_weights": 3,
+      "multi_weight": true,
+      "slots": [
+        23,
+        40,
+        17
+      ],
+      "members": [
+        {
+          "slot": 23,
+          "postscript": "YWYaSongTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 40,
+          "postscript": "YWYaSongTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 1
+        },
+        {
+          "slot": 17,
+          "postscript": "YWYaSongTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 2
+        }
+      ]
+    },
+    {
+      "family_id": 47,
+      "base": "ywyouquti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        15
+      ],
+      "members": [
+        {
+          "slot": 15,
+          "postscript": "YWYouQuTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 48,
+      "base": "ywyuanti",
+      "n_weights": 6,
+      "multi_weight": true,
+      "slots": [
+        41,
+        29,
+        38,
+        8,
+        83,
+        80
+      ],
+      "members": [
+        {
+          "slot": 41,
+          "postscript": "YWYuanTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 29,
+          "postscript": "YWYuanTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 38,
+          "postscript": "YWYuanTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 2
+        },
+        {
+          "slot": 8,
+          "postscript": "YWYuanTi-SemiBold",
+          "weight": "SemiBold",
+          "weight_rank": 600,
+          "weight_idx": 3
+        },
+        {
+          "slot": 83,
+          "postscript": "YWYuanTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 4
+        },
+        {
+          "slot": 80,
+          "postscript": "YWYuanTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 5
+        }
+      ]
+    },
+    {
+      "family_id": 49,
+      "base": "ywzhenzhuti",
+      "n_weights": 1,
+      "multi_weight": false,
+      "slots": [
+        71
+      ],
+      "members": [
+        {
+          "slot": 71,
+          "postscript": "YWZhenZhuTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        }
+      ]
+    },
+    {
+      "family_id": 50,
+      "base": "ywzhudaiti",
+      "n_weights": 3,
+      "multi_weight": true,
+      "slots": [
+        52,
+        66,
+        44
+      ],
+      "members": [
+        {
+          "slot": 52,
+          "postscript": "YWZhuDaiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 66,
+          "postscript": "YWZhuDaiTi-Medium",
+          "weight": "Medium",
+          "weight_rank": 500,
+          "weight_idx": 1
+        },
+        {
+          "slot": 44,
+          "postscript": "YWZhuDaiTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 2
+        }
+      ]
+    },
+    {
+      "family_id": 51,
+      "base": "ywzhuti",
+      "n_weights": 4,
+      "multi_weight": true,
+      "slots": [
+        48,
+        51,
+        35,
+        46
+      ],
+      "members": [
+        {
+          "slot": 48,
+          "postscript": "YWZhuTi-Light",
+          "weight": "Light",
+          "weight_rank": 300,
+          "weight_idx": 0
+        },
+        {
+          "slot": 51,
+          "postscript": "YWZhuTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 1
+        },
+        {
+          "slot": 35,
+          "postscript": "YWZhuTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 2
+        },
+        {
+          "slot": 46,
+          "postscript": "YWZhuTi-Heavy",
+          "weight": "Heavy",
+          "weight_rank": 800,
+          "weight_idx": 3
+        }
+      ]
+    },
+    {
+      "family_id": 52,
+      "base": "ywzongyiti",
+      "n_weights": 2,
+      "multi_weight": true,
+      "slots": [
+        11,
+        90
+      ],
+      "members": [
+        {
+          "slot": 11,
+          "postscript": "YWZongYiTi-Regular",
+          "weight": "Regular",
+          "weight_rank": 400,
+          "weight_idx": 0
+        },
+        {
+          "slot": 90,
+          "postscript": "YWZongYiTi-Bold",
+          "weight": "Bold",
+          "weight_rank": 700,
+          "weight_idx": 1
+        }
+      ]
+    }
+  ]
+}

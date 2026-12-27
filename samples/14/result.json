@@ -1,0 +1,1665 @@
+{
+  "page": "samples/14/input.jpg",
+  "config": {
+    "path": "config.json",
+    "version": "1.0"
+  },
+  "models": {
+    "kanji": [
+      "v31",
+      "kanji_w32_96",
+      "dual_w32_96"
+    ],
+    "primary_ensemble": [
+      "v31",
+      "kanji_w32_96"
+    ],
+    "reference_ensemble": [
+      "v31",
+      "dual_w32_96"
+    ],
+    "kana": "kana_r1",
+    "font_list": "font_list_96.json"
+  },
+  "bubbles": [
+    {
+      "id": 1,
+      "box": [
+        756,
+        121,
+        855,
+        469
+      ],
+      "crop": [
+        749,
+        114,
+        862,
+        476
+      ],
+      "text": "それかお兄さんに恋してるんですよ。",
+      "chars": [
+        {
+          "char": "そ",
+          "box": [
+            67.4,
+            9.5,
+            104.9,
+            46.9
+          ],
+          "score": 0.9783,
+          "gx0": 816.4,
+          "gy0": 123.5,
+          "gx1": 853.9,
+          "gy1": 160.9,
+          "canvas_idx": 0,
+          "script": "hira",
+          "glyph_box": [
+            814,
+            122,
+            856,
+            163
+          ],
+          "raw": 42
+        },
+        {
+          "char": "れ",
+          "box": [
+            67.7,
+            51.5,
+            105.6,
+            87.3
+          ],
+          "score": 0.9749,
+          "gx0": 816.7,
+          "gy0": 165.5,
+          "gx1": 854.6,
+          "gy1": 201.3,
+          "canvas_idx": 1,
+          "script": "hira",
+          "glyph_box": [
+            815,
+            164,
+            857,
+            203
+          ],
+          "raw": 42
+        },
+        {
+          "char": "か",
+          "box": [
+            67.4,
+            92.9,
+            105.2,
+            128.8
+          ],
+          "score": 0.987,
+          "gx0": 816.4,
+          "gy0": 206.9,
+          "gx1": 854.2,
+          "gy1": 242.8,
+          "canvas_idx": 2,
+          "script": "hira",
+          "glyph_box": [
+            814,
+            205,
+            856,
+            245
+          ],
+          "raw": 42
+        },
+        {
+          "char": "お",
+          "box": [
+            67.9,
+            134.3,
+            104.3,
+            171.0
+          ],
+          "score": 0.9765,
+          "gx0": 816.9,
+          "gy0": 248.3,
+          "gx1": 853.3,
+          "gy1": 285.0,
+          "canvas_idx": 3,
+          "script": "hira",
+          "glyph_box": [
+            815,
+            246,
+            855,
+            287
+          ],
+          "raw": 41
+        },
+        {
+          "char": "兄",
+          "box": [
+            66.8,
+            174.0,
+            105.6,
+            214.2
+          ],
+          "score": 0.9411,
+          "gx0": 815.8,
+          "gy0": 288.0,
+          "gx1": 854.6,
+          "gy1": 328.2,
+          "canvas_idx": 4,
+          "script": "kanji",
+          "glyph_box": [
+            814,
+            286,
+            857,
+            330
+          ],
+          "raw": 44
+        },
+        {
+          "char": "さ",
+          "box": [
+            70.8,
+            216.7,
+            100.5,
+            253.5
+          ],
+          "score": 0.9738,
+          "gx0": 819.8,
+          "gy0": 330.7,
+          "gx1": 849.5,
+          "gy1": 367.5,
+          "canvas_idx": 5,
+          "script": "hira",
+          "glyph_box": [
+            818,
+            329,
+            852,
+            370
+          ],
+          "raw": 41
+        },
+        {
+          "char": "ん",
+          "box": [
+            67.4,
+            258.7,
+            105.3,
+            294.4
+          ],
+          "score": 0.9767,
+          "gx0": 816.4,
+          "gy0": 372.7,
+          "gx1": 854.3,
+          "gy1": 408.4,
+          "canvas_idx": 6,
+          "script": "hira",
+          "glyph_box": [
+            814,
+            371,
+            856,
+            410
+          ],
+          "raw": 42
+        },
+        {
+          "char": "に",
+          "box": [
+            69.6,
+            301.5,
+            103.2,
+            336.3
+          ],
+          "score": 0.9834,
+          "gx0": 818.6,
+          "gy0": 415.5,
+          "gx1": 852.2,
+          "gy1": 450.3,
+          "canvas_idx": 7,
+          "script": "hira",
+          "glyph_box": [
+            817,
+            414,
+            854,
+            452
+          ],
+          "raw": 38
+        },
+        {
+          "char": "恋",
+          "box": [
+            7.3,
+            7.2,
+            47.9,
+            47.7
+          ],
+          "score": 0.9828,
+          "gx0": 756.3,
+          "gy0": 121.2,
+          "gx1": 796.9,
+          "gy1": 161.7,
+          "canvas_idx": 8,
+          "script": "kanji",
+          "glyph_box": [
+            754,
+            119,
+            799,
+            164
+          ],
+          "raw": 45
+        },
+        {
+          "char": "し",
+          "box": [
+            13.5,
+            51.0,
+            45.4,
+            87.7
+          ],
+          "score": 0.9669,
+          "gx0": 762.5,
+          "gy0": 165.0,
+          "gx1": 794.4,
+          "gy1": 201.7,
+          "canvas_idx": 9,
+          "script": "hira",
+          "glyph_box": [
+            760,
+            163,
+            796,
+            204
+          ],
+          "raw": 41
+        },
+        {
+          "char": "て",
+          "box": [
+            9.2,
+            93.5,
+            45.5,
+            128.8
+          ],
+          "score": 0.9861,
+          "gx0": 758.2,
+          "gy0": 207.5,
+          "gx1": 794.5,
+          "gy1": 242.8,
+          "canvas_idx": 10,
+          "script": "hira",
+          "glyph_box": [
+            756,
+            206,
+            796,
+            245
+          ],
+          "raw": 40
+        },
+        {
+          "char": "る",
+          "box": [
+            11.3,
+            134.6,
+            42.7,
+            170.2
+          ],
+          "score": 0.9821,
+          "gx0": 760.3,
+          "gy0": 248.6,
+          "gx1": 791.7,
+          "gy1": 284.2,
+          "canvas_idx": 11,
+          "script": "hira",
+          "glyph_box": [
+            758,
+            247,
+            794,
+            286
+          ],
+          "raw": 39
+        },
+        {
+          "char": "ん",
+          "box": [
+            8.9,
+            175.5,
+            46.6,
+            211.4
+          ],
+          "score": 0.9726,
+          "gx0": 757.9,
+          "gy0": 289.5,
+          "gx1": 795.6,
+          "gy1": 325.4,
+          "canvas_idx": 12,
+          "script": "hira",
+          "glyph_box": [
+            756,
+            288,
+            798,
+            327
+          ],
+          "raw": 42
+        },
+        {
+          "char": "で",
+          "box": [
+            9.1,
+            218.4,
+            46.5,
+            253.3
+          ],
+          "score": 0.9806,
+          "gx0": 758.1,
+          "gy0": 332.4,
+          "gx1": 795.5,
+          "gy1": 367.3,
+          "canvas_idx": 13,
+          "script": "hira",
+          "glyph_box": [
+            756,
+            330,
+            798,
+            369
+          ],
+          "raw": 42
+        },
+        {
+          "char": "す",
+          "box": [
+            8.1,
+            257.9,
+            46.9,
+            297.3
+          ],
+          "score": 0.9782,
+          "gx0": 757.1,
+          "gy0": 371.9,
+          "gx1": 795.9,
+          "gy1": 411.3,
+          "canvas_idx": 14,
+          "script": "hira",
+          "glyph_box": [
+            755,
+            370,
+            798,
+            413
+          ],
+          "raw": 43
+        },
+        {
+          "char": "よ",
+          "box": [
+            12.3,
+            300.7,
+            41.9,
+            336.8
+          ],
+          "score": 0.9727,
+          "gx0": 761.3,
+          "gy0": 414.7,
+          "gx1": 790.9,
+          "gy1": 450.8,
+          "canvas_idx": 15,
+          "script": "hira",
+          "glyph_box": [
+            759,
+            413,
+            793,
+            453
+          ],
+          "raw": 40
+        },
+        {
+          "char": "。",
+          "box": [
+            29.9,
+            341.3,
+            44.7,
+            355.6
+          ],
+          "score": 0.9123,
+          "gx0": 778.9,
+          "gy0": 455.3,
+          "gx1": 793.7,
+          "gy1": 469.6,
+          "canvas_idx": null,
+          "script": "punct"
+        }
+      ],
+      "mean_score": 0.9721176470588235,
+      "mode": "kanji",
+      "kanji_result": {
+        "decision_rule": "primary_ensemble",
+        "ensemble_v31_kanjiw": [
+          {
+            "postscript": "YWSongTi-Heavy",
+            "p": 0.966768354177475
+          },
+          {
+            "postscript": "YWSongTi-Ultra",
+            "p": 0.0024413499631918967
+          },
+          {
+            "postscript": "YWYaSongTi-Bold",
+            "p": 0.0012016297841910273
+          },
+          {
+            "postscript": "YWSongTi-Bold",
+            "p": 0.0007456397288478911
+          },
+          {
+            "postscript": "YWSongTi-Regular",
+            "p": 0.000745099488995038
+          }
+        ],
+        "ensemble_v31_dualw": [
+          {
+            "postscript": "YWSongTi-Heavy",
+            "p": 0.9660019278526306
+          },
+          {
+            "postscript": "YWSongTi-Ultra",
+            "p": 0.001739517436362803
+          },
+          {
+            "postscript": "YWYaSongTi-Bold",
+            "p": 0.0016666868468746543
+          }
+        ],
+        "per_model_top1": {
+          "v31": "YWSongTi-Heavy",
+          "kanji_w32_96": "YWSongTi-Heavy",
+          "dual_w32_96": "YWSongTi-Heavy"
+        },
+        "per_model_top3": {
+          "v31": [
+            "YWSongTi-Heavy",
+            "YWSongTi-Ultra",
+            "YWYaSongTi-Bold"
+          ],
+          "kanji_w32_96": [
+            "YWSongTi-Heavy",
+            "YWSongTi-Ultra",
+            "YWSongTi-Bold"
+          ],
+          "dual_w32_96": [
+            "YWSongTi-Heavy",
+            "YWYaSongTi-Bold",
+            "YWSongTi-Bold"
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "box": [
+        431,
+        715,
+        542,
+        883
+      ],
+      "crop": [
+        424,
+        708,
+        549,
+        890
+      ],
+      "text": "無えってそういうのは。家族つったろ。",
+      "chars": [
+        {
+          "char": "無",
+          "box": [
+            83.8,
+            7.6,
+            108.2,
+            31.6
+          ],
+          "score": 0.8955,
+          "gx0": 507.8,
+          "gy0": 715.6,
+          "gx1": 532.2,
+          "gy1": 739.6,
+          "canvas_idx": 16,
+          "script": "kanji",
+          "glyph_box": [
+            506,
+            714,
+            534,
+            742
+          ],
+          "raw": 28
+        },
+        {
+          "char": "え",
+          "box": [
+            90.6,
+            36.4,
+            106.4,
+            55.8
+          ],
+          "score": 0.7026,
+          "gx0": 514.6,
+          "gy0": 744.4,
+          "gx1": 530.4,
+          "gy1": 763.8,
+          "canvas_idx": 17,
+          "script": "hira",
+          "glyph_box": [
+            513,
+            742,
+            532,
+            766
+          ],
+          "raw": 24
+        },
+        {
+          "char": "っ",
+          "box": [
+            87.7,
+            65.9,
+            106.7,
+            80.2
+          ],
+          "score": 0.9577,
+          "gx0": 511.7,
+          "gy0": 773.9,
+          "gx1": 530.7,
+          "gy1": 788.2,
+          "canvas_idx": 18,
+          "script": "hira",
+          "glyph_box": [
+            510,
+            772,
+            533,
+            790
+          ],
+          "raw": 23
+        },
+        {
+          "char": "て",
+          "box": [
+            84.7,
+            88.8,
+            106.2,
+            110.4
+          ],
+          "score": 0.9645,
+          "gx0": 508.7,
+          "gy0": 796.8,
+          "gx1": 530.2,
+          "gy1": 818.4,
+          "canvas_idx": 19,
+          "script": "hira",
+          "glyph_box": [
+            507,
+            795,
+            532,
+            820
+          ],
+          "raw": 25
+        },
+        {
+          "char": "そ",
+          "box": [
+            49.3,
+            8.2,
+            66.9,
+            31.9
+          ],
+          "score": 0.9637,
+          "gx0": 473.3,
+          "gy0": 716.2,
+          "gx1": 490.9,
+          "gy1": 739.9,
+          "canvas_idx": 20,
+          "script": "hira",
+          "glyph_box": [
+            471,
+            714,
+            493,
+            742
+          ],
+          "raw": 28
+        },
+        {
+          "char": "う",
+          "box": [
+            50.3,
+            34.5,
+            65.4,
+            59.0
+          ],
+          "score": 0.9147,
+          "gx0": 474.3,
+          "gy0": 742.5,
+          "gx1": 489.4,
+          "gy1": 767.0,
+          "canvas_idx": 21,
+          "script": "hira",
+          "glyph_box": [
+            472,
+            740,
+            491,
+            769
+          ],
+          "raw": 29
+        },
+        {
+          "char": "い",
+          "box": [
+            47.7,
+            63.8,
+            68.6,
+            82.1
+          ],
+          "score": 0.9686,
+          "gx0": 471.7,
+          "gy0": 771.8,
+          "gx1": 492.6,
+          "gy1": 790.1,
+          "canvas_idx": 22,
+          "script": "hira",
+          "glyph_box": [
+            470,
+            770,
+            495,
+            792
+          ],
+          "raw": 25
+        },
+        {
+          "char": "う",
+          "box": [
+            50.5,
+            87.6,
+            65.2,
+            111.6
+          ],
+          "score": 0.9145,
+          "gx0": 474.5,
+          "gy0": 795.6,
+          "gx1": 489.2,
+          "gy1": 819.6,
+          "canvas_idx": 23,
+          "script": "hira",
+          "glyph_box": [
+            472,
+            794,
+            491,
+            822
+          ],
+          "raw": 28
+        },
+        {
+          "char": "の",
+          "box": [
+            47.3,
+            115.6,
+            69.0,
+            136.3
+          ],
+          "score": 0.9697,
+          "gx0": 471.3,
+          "gy0": 823.6,
+          "gx1": 493.0,
+          "gy1": 844.3,
+          "canvas_idx": 24,
+          "script": "hira",
+          "glyph_box": [
+            469,
+            822,
+            495,
+            846
+          ],
+          "raw": 26
+        },
+        {
+          "char": "は",
+          "box": [
+            47.8,
+            141.2,
+            69.3,
+            163.4
+          ],
+          "score": 0.9664,
+          "gx0": 471.8,
+          "gy0": 849.2,
+          "gx1": 493.3,
+          "gy1": 871.4,
+          "canvas_idx": 25,
+          "script": "hira",
+          "glyph_box": [
+            470,
+            847,
+            495,
+            873
+          ],
+          "raw": 26
+        },
+        {
+          "char": "。",
+          "box": [
+            59.3,
+            167.0,
+            69.0,
+            176.1
+          ],
+          "score": 0.8725,
+          "gx0": 483.3,
+          "gy0": 875.0,
+          "gx1": 493.0,
+          "gy1": 884.1,
+          "canvas_idx": null,
+          "script": "punct"
+        },
+        {
+          "char": "家",
+          "box": [
+            9.3,
+            7.3,
+            33.0,
+            31.9
+          ],
+          "score": 0.9684,
+          "gx0": 433.3,
+          "gy0": 715.3,
+          "gx1": 457.0,
+          "gy1": 739.9,
+          "canvas_idx": 26,
+          "script": "kanji",
+          "glyph_box": [
+            431,
+            713,
+            459,
+            742
+          ],
+          "raw": 29
+        },
+        {
+          "char": "族",
+          "box": [
+            8.2,
+            33.5,
+            33.8,
+            59.0
+          ],
+          "score": 0.9672,
+          "gx0": 432.2,
+          "gy0": 741.5,
+          "gx1": 457.8,
+          "gy1": 767.0,
+          "canvas_idx": 27,
+          "script": "kanji",
+          "glyph_box": [
+            430,
+            740,
+            460,
+            769
+          ],
+          "raw": 30
+        },
+        {
+          "char": "つ",
+          "box": [
+            9.4,
+            64.7,
+            32.2,
+            81.6
+          ],
+          "score": 0.9615,
+          "gx0": 433.4,
+          "gy0": 772.7,
+          "gx1": 456.2,
+          "gy1": 789.6,
+          "canvas_idx": 28,
+          "script": "hira",
+          "glyph_box": [
+            431,
+            771,
+            458,
+            792
+          ],
+          "raw": 27
+        },
+        {
+          "char": "っ",
+          "box": [
+            13.1,
+            92.4,
+            32.1,
+            106.4
+          ],
+          "score": 0.9468,
+          "gx0": 437.1,
+          "gy0": 800.4,
+          "gx1": 456.1,
+          "gy1": 814.4,
+          "canvas_idx": 29,
+          "script": "hira",
+          "glyph_box": [
+            435,
+            798,
+            458,
+            816
+          ],
+          "raw": 23
+        },
+        {
+          "char": "た",
+          "box": [
+            10.9,
+            114.2,
+            32.0,
+            136.5
+          ],
+          "score": 0.9734,
+          "gx0": 434.9,
+          "gy0": 822.2,
+          "gx1": 456.0,
+          "gy1": 844.5,
+          "canvas_idx": 30,
+          "script": "hira",
+          "glyph_box": [
+            433,
+            820,
+            458,
+            846
+          ],
+          "raw": 26
+        },
+        {
+          "char": "ろ",
+          "box": [
+            11.3,
+            140.8,
+            31.3,
+            163.6
+          ],
+          "score": 0.9624,
+          "gx0": 435.3,
+          "gy0": 848.8,
+          "gx1": 455.3,
+          "gy1": 871.6,
+          "canvas_idx": 31,
+          "script": "hira",
+          "glyph_box": [
+            433,
+            847,
+            457,
+            874
+          ],
+          "raw": 27
+        },
+        {
+          "char": "。",
+          "box": [
+            21.9,
+            167.0,
+            32.2,
+            176.2
+          ],
+          "score": 0.9041,
+          "gx0": 445.9,
+          "gy0": 875.0,
+          "gx1": 456.2,
+          "gy1": 884.2,
+          "canvas_idx": null,
+          "script": "punct"
+        }
+      ],
+      "mean_score": 0.9319000000000001,
+      "mode": "kanji",
+      "kanji_result": {
+        "decision_rule": "primary_ensemble",
+        "ensemble_v31_kanjiw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.647422194480896
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.02392640057951212
+          },
+          {
+            "postscript": "YWZhuTi-Regular",
+            "p": 0.023655041120946407
+          },
+          {
+            "postscript": "YWJiaoMinTi-Regular",
+            "p": 0.021709667518734932
+          },
+          {
+            "postscript": "YWJiaoMinTi-Light",
+            "p": 0.02101706527173519
+          }
+        ],
+        "ensemble_v31_dualw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.7072834372520447
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.032056476920843124
+          },
+          {
+            "postscript": "YWJiaoMinTi-Light",
+            "p": 0.02202780544757843
+          }
+        ],
+        "per_model_top1": {
+          "v31": "YWHeiTI-Medium",
+          "kanji_w32_96": "YWHeiTI-Medium",
+          "dual_w32_96": "YWHeiTI-Medium"
+        },
+        "per_model_top3": {
+          "v31": [
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Bold",
+            "YWJiaoMinTi-Light"
+          ],
+          "kanji_w32_96": [
+            "YWHeiTI-Medium",
+            "YWZhuTi-Regular",
+            "YWJiaoMinTi-Regular"
+          ],
+          "dual_w32_96": [
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Bold",
+            "YWHeiTi-Regular"
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "box": [
+        758,
+        1086,
+        809,
+        1246
+      ],
+      "crop": [
+        751,
+        1079,
+        816,
+        1253
+      ],
+      "text": "そうだと思うんですけど。",
+      "chars": [
+        {
+          "char": "そ",
+          "box": [
+            41.1,
+            7.7,
+            55.4,
+            27.4
+          ],
+          "score": 0.9444,
+          "gx0": 792.1,
+          "gy0": 1086.7,
+          "gx1": 806.4,
+          "gy1": 1106.4,
+          "canvas_idx": 32,
+          "script": "hira",
+          "glyph_box": [
+            790,
+            1085,
+            808,
+            1108
+          ],
+          "raw": 23
+        },
+        {
+          "char": "う",
+          "box": [
+            42.0,
+            29.5,
+            54.2,
+            49.5
+          ],
+          "score": 0.9573,
+          "gx0": 793.0,
+          "gy0": 1108.5,
+          "gx1": 805.2,
+          "gy1": 1128.5,
+          "canvas_idx": 33,
+          "script": "hira",
+          "glyph_box": [
+            791,
+            1106,
+            807,
+            1130
+          ],
+          "raw": 24
+        },
+        {
+          "char": "だ",
+          "box": [
+            39.0,
+            50.8,
+            58.6,
+            69.6
+          ],
+          "score": 0.9296,
+          "gx0": 790.0,
+          "gy0": 1129.8,
+          "gx1": 809.6,
+          "gy1": 1148.6,
+          "canvas_idx": 34,
+          "script": "hira",
+          "glyph_box": [
+            788,
+            1128,
+            812,
+            1151
+          ],
+          "raw": 24
+        },
+        {
+          "char": "と",
+          "box": [
+            42.8,
+            72.7,
+            54.5,
+            92.0
+          ],
+          "score": 0.9513,
+          "gx0": 793.8,
+          "gy0": 1151.7,
+          "gx1": 805.5,
+          "gy1": 1171.0,
+          "canvas_idx": 35,
+          "script": "hira",
+          "glyph_box": [
+            792,
+            1150,
+            808,
+            1173
+          ],
+          "raw": 23
+        },
+        {
+          "char": "思",
+          "box": [
+            7.7,
+            7.7,
+            27.9,
+            27.3
+          ],
+          "score": 0.9397,
+          "gx0": 758.7,
+          "gy0": 1086.7,
+          "gx1": 778.9,
+          "gy1": 1106.3,
+          "canvas_idx": 36,
+          "script": "kanji",
+          "glyph_box": [
+            757,
+            1085,
+            781,
+            1108
+          ],
+          "raw": 24
+        },
+        {
+          "char": "う",
+          "box": [
+            11.2,
+            29.4,
+            23.9,
+            49.5
+          ],
+          "score": 0.9062,
+          "gx0": 762.2,
+          "gy0": 1108.4,
+          "gx1": 774.9,
+          "gy1": 1128.5,
+          "canvas_idx": 37,
+          "script": "hira",
+          "glyph_box": [
+            760,
+            1106,
+            777,
+            1130
+          ],
+          "raw": 24
+        },
+        {
+          "char": "ん",
+          "box": [
+            9.3,
+            51.4,
+            26.8,
+            69.5
+          ],
+          "score": 0.9683,
+          "gx0": 760.3,
+          "gy0": 1130.4,
+          "gx1": 777.8,
+          "gy1": 1148.5,
+          "canvas_idx": 38,
+          "script": "hira",
+          "glyph_box": [
+            758,
+            1128,
+            780,
+            1150
+          ],
+          "raw": 22
+        },
+        {
+          "char": "で",
+          "box": [
+            8.2,
+            71.7,
+            28.5,
+            91.8
+          ],
+          "score": 0.9701,
+          "gx0": 759.2,
+          "gy0": 1150.7,
+          "gx1": 779.5,
+          "gy1": 1170.8,
+          "canvas_idx": 39,
+          "script": "hira",
+          "glyph_box": [
+            757,
+            1149,
+            782,
+            1173
+          ],
+          "raw": 25
+        },
+        {
+          "char": "す",
+          "box": [
+            8.1,
+            93.9,
+            27.6,
+            114.8
+          ],
+          "score": 0.9265,
+          "gx0": 759.1,
+          "gy0": 1172.9,
+          "gx1": 778.6,
+          "gy1": 1193.8,
+          "canvas_idx": 40,
+          "script": "hira",
+          "glyph_box": [
+            757,
+            1171,
+            781,
+            1196
+          ],
+          "raw": 25
+        },
+        {
+          "char": "け",
+          "box": [
+            10.0,
+            116.7,
+            26.5,
+            136.0
+          ],
+          "score": 0.9665,
+          "gx0": 761.0,
+          "gy0": 1195.7,
+          "gx1": 777.5,
+          "gy1": 1215.0,
+          "canvas_idx": 41,
+          "script": "hira",
+          "glyph_box": [
+            759,
+            1194,
+            780,
+            1217
+          ],
+          "raw": 23
+        },
+        {
+          "char": "ど",
+          "box": [
+            11.6,
+            137.7,
+            27.4,
+            157.1
+          ],
+          "score": 0.9679,
+          "gx0": 762.6,
+          "gy0": 1216.7,
+          "gx1": 778.4,
+          "gy1": 1236.1,
+          "canvas_idx": 42,
+          "script": "hira",
+          "glyph_box": [
+            761,
+            1215,
+            780,
+            1238
+          ],
+          "raw": 23
+        },
+        {
+          "char": "。",
+          "box": [
+            18.9,
+            159.4,
+            27.5,
+            167.7
+          ],
+          "score": 0.8442,
+          "gx0": 769.9,
+          "gy0": 1238.4,
+          "gx1": 778.5,
+          "gy1": 1246.7,
+          "canvas_idx": null,
+          "script": "punct"
+        }
+      ],
+      "mean_score": 0.9393333333333335,
+      "mode": "kanji",
+      "kanji_result": {
+        "decision_rule": "primary_ensemble",
+        "ensemble_v31_kanjiw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.3692525662481785
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.35014116019010544
+          },
+          {
+            "postscript": "YWHeiTi-Regular",
+            "p": 0.053847840055823326
+          },
+          {
+            "postscript": "YWJiaoKeShu-Regular",
+            "p": 0.02995537454262376
+          },
+          {
+            "postscript": "YWXiangSuTi-Bold",
+            "p": 0.015356813091784716
+          }
+        ],
+        "ensemble_v31_dualw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.6376709938049316
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.18357448279857635
+          },
+          {
+            "postscript": "YWHeiTi-Regular",
+            "p": 0.06572696566581726
+          }
+        ],
+        "per_model_top1": {
+          "v31": "YWHeiTI-Medium",
+          "kanji_w32_96": "YWJiaoKeShu-Bold",
+          "dual_w32_96": "YWJiaoKeShu-Bold"
+        },
+        "per_model_top3": {
+          "v31": [
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Bold",
+            "YWHeiTi-Regular"
+          ],
+          "kanji_w32_96": [
+            "YWJiaoKeShu-Bold",
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Regular"
+          ],
+          "dual_w32_96": [
+            "YWJiaoKeShu-Bold",
+            "YWHeiTI-Medium",
+            "YWYouQuTi-Regular"
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "box": [
+        357,
+        1091,
+        409,
+        1229
+      ],
+      "crop": [
+        350,
+        1084,
+        416,
+        1236
+      ],
+      "text": "根拠ねー事言うなっつの。",
+      "chars": [
+        {
+          "char": "根",
+          "box": [
+            38.2,
+            7.7,
+            58.5,
+            27.7
+          ],
+          "score": 0.9791,
+          "gx0": 388.2,
+          "gy0": 1091.7,
+          "gx1": 408.5,
+          "gy1": 1111.7,
+          "canvas_idx": 43,
+          "script": "kanji",
+          "glyph_box": [
+            386,
+            1090,
+            410,
+            1114
+          ],
+          "raw": 24
+        },
+        {
+          "char": "拠",
+          "box": [
+            38.3,
+            29.1,
+            59.2,
+            49.3
+          ],
+          "score": 0.9719,
+          "gx0": 388.3,
+          "gy0": 1113.1,
+          "gx1": 409.2,
+          "gy1": 1133.3,
+          "canvas_idx": 44,
+          "script": "kanji",
+          "glyph_box": [
+            386,
+            1111,
+            411,
+            1135
+          ],
+          "raw": 25
+        },
+        {
+          "char": "ね",
+          "box": [
+            39.3,
+            51.0,
+            58.1,
+            70.0
+          ],
+          "score": 0.9815,
+          "gx0": 389.3,
+          "gy0": 1135.0,
+          "gx1": 408.1,
+          "gy1": 1154.0,
+          "canvas_idx": 45,
+          "script": "hira",
+          "glyph_box": [
+            387,
+            1133,
+            410,
+            1156
+          ],
+          "raw": 23
+        },
+        {
+          "char": "ー",
+          "box": [
+            46.0,
+            73.4,
+            51.0,
+            92.3
+          ],
+          "score": 0.9106,
+          "gx0": 396.0,
+          "gy0": 1157.4,
+          "gx1": 401.0,
+          "gy1": 1176.3,
+          "canvas_idx": null,
+          "script": "punct"
+        },
+        {
+          "char": "事",
+          "box": [
+            38.7,
+            94.5,
+            58.8,
+            114.9
+          ],
+          "score": 0.988,
+          "gx0": 388.7,
+          "gy0": 1178.5,
+          "gx1": 408.8,
+          "gy1": 1198.9,
+          "canvas_idx": 46,
+          "script": "kanji",
+          "glyph_box": [
+            387,
+            1176,
+            411,
+            1201
+          ],
+          "raw": 25
+        },
+        {
+          "char": "言",
+          "box": [
+            7.9,
+            7.8,
+            28.0,
+            27.2
+          ],
+          "score": 0.9803,
+          "gx0": 357.9,
+          "gy0": 1091.8,
+          "gx1": 378.0,
+          "gy1": 1111.2,
+          "canvas_idx": 47,
+          "script": "kanji",
+          "glyph_box": [
+            356,
+            1090,
+            380,
+            1113
+          ],
+          "raw": 24
+        },
+        {
+          "char": "う",
+          "box": [
+            11.6,
+            29.6,
+            24.1,
+            49.4
+          ],
+          "score": 0.9294,
+          "gx0": 361.6,
+          "gy0": 1113.6,
+          "gx1": 374.1,
+          "gy1": 1133.4,
+          "canvas_idx": 48,
+          "script": "hira",
+          "glyph_box": [
+            360,
+            1112,
+            376,
+            1135
+          ],
+          "raw": 23
+        },
+        {
+          "char": "な",
+          "box": [
+            10.2,
+            51.3,
+            26.4,
+            70.8
+          ],
+          "score": 0.973,
+          "gx0": 360.2,
+          "gy0": 1135.3,
+          "gx1": 376.4,
+          "gy1": 1154.8,
+          "canvas_idx": 49,
+          "script": "hira",
+          "glyph_box": [
+            358,
+            1133,
+            378,
+            1157
+          ],
+          "raw": 24
+        },
+        {
+          "char": "っ",
+          "box": [
+            11.6,
+            77.1,
+            27.2,
+            88.7
+          ],
+          "score": 0.9227,
+          "gx0": 361.6,
+          "gy0": 1161.1,
+          "gx1": 377.2,
+          "gy1": 1172.7,
+          "canvas_idx": 50,
+          "script": "hira",
+          "glyph_box": [
+            360,
+            1159,
+            379,
+            1175
+          ],
+          "raw": 19
+        },
+        {
+          "char": "つ",
+          "box": [
+            8.7,
+            98.0,
+            27.4,
+            111.9
+          ],
+          "score": 0.9616,
+          "gx0": 358.7,
+          "gy0": 1182.0,
+          "gx1": 377.4,
+          "gy1": 1195.9,
+          "canvas_idx": 51,
+          "script": "hira",
+          "glyph_box": [
+            357,
+            1180,
+            379,
+            1198
+          ],
+          "raw": 22
+        },
+        {
+          "char": "の",
+          "box": [
+            9.1,
+            117.9,
+            27.1,
+            135.1
+          ],
+          "score": 0.9652,
+          "gx0": 359.1,
+          "gy0": 1201.9,
+          "gx1": 377.1,
+          "gy1": 1219.1,
+          "canvas_idx": 52,
+          "script": "hira",
+          "glyph_box": [
+            357,
+            1200,
+            379,
+            1221
+          ],
+          "raw": 22
+        },
+        {
+          "char": "。",
+          "box": [
+            19.3,
+            138.2,
+            27.3,
+            145.9
+          ],
+          "score": 0.6783,
+          "gx0": 369.3,
+          "gy0": 1222.2,
+          "gx1": 377.3,
+          "gy1": 1229.9,
+          "canvas_idx": null,
+          "script": "punct"
+        }
+      ],
+      "mean_score": 0.9368000000000002,
+      "mode": "kanji",
+      "kanji_result": {
+        "decision_rule": "primary_ensemble",
+        "ensemble_v31_kanjiw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.23212184011936188
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.14837808161973953
+          },
+          {
+            "postscript": "YWXiangSuTi-Bold",
+            "p": 0.03705868870019913
+          },
+          {
+            "postscript": "YWShuQinTi-Regular",
+            "p": 0.03621670603752136
+          },
+          {
+            "postscript": "YWJiaoMinTi-Light",
+            "p": 0.032415117137134075
+          }
+        ],
+        "ensemble_v31_dualw": [
+          {
+            "postscript": "YWHeiTI-Medium",
+            "p": 0.29228222370147705
+          },
+          {
+            "postscript": "YWJiaoKeShu-Bold",
+            "p": 0.20505915582180023
+          },
+          {
+            "postscript": "YWJiaoMinTi-Light",
+            "p": 0.04095178842544556
+          }
+        ],
+        "per_model_top1": {
+          "v31": "YWHeiTI-Medium",
+          "kanji_w32_96": "YWHeiTI-Medium",
+          "dual_w32_96": "YWJiaoKeShu-Bold"
+        },
+        "per_model_top3": {
+          "v31": [
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Bold",
+            "YWJiaoMinTi-Light"
+          ],
+          "kanji_w32_96": [
+            "YWHeiTI-Medium",
+            "YWJiaoKeShu-Bold",
+            "YWXiangSuTi-Bold"
+          ],
+          "dual_w32_96": [
+            "YWJiaoKeShu-Bold",
+            "YWJiaoMinTi-Light",
+            "YWHeiTI-Medium"
+          ]
+        }
+      }
+    }
+  ]
+}

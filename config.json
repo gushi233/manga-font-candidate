@@ -1,0 +1,55 @@
+{
+  "config_version": "1.0",
+  "description": "漫画字体识别流水线配置。换模型/换库只需改这里，不用改代码。",
+  "paths": {
+    "charspot_dir": "charspot/manga-ocr-charspot-small",
+    "font_list": "libs/font_list_96.json",
+    "weight_table": "libs/weight_table_96.json",
+    "kana_font_lib": "libs/kana_font_lib.json",
+    "kana_classes": "libs/kana_classes.json",
+    "manifest": "libs/manifest_93.csv"
+  },
+  "kanji_models": [
+    {
+      "name": "v31",
+      "path": "models/kanji/v3_1_p0_ft/best_model.pt",
+      "ensemble_weight": 0.5,
+      "note": "93-class teacher model (FontNetV3 width 48)"
+    },
+    {
+      "name": "kanji_w32_96",
+      "path": "models/kanji/kanji_w32_96_r1/best_model.pt",
+      "ensemble_weight": 0.5,
+      "note": "96-class kanji-only model (FontNetV3 width 32, weight-aware)"
+    },
+    {
+      "name": "dual_w32_96",
+      "path": "models/dual/dual_w32_96_r1/best_model.pt",
+      "ensemble_weight": 0.0,
+      "note": "96-class dual-head model (kanji + kana); reference only"
+    }
+  ],
+  "primary_ensemble": ["v31", "kanji_w32_96"],
+  "reference_ensemble": ["v31", "dual_w32_96"],
+  "new_class_model": "kanji_w32_96",
+  "kana_model": {
+    "name": "kana_r1",
+    "path": "models/kana/kana_r1/best_model.pt"
+  },
+  "rules": {
+    "charspot_verify_min_chars": 3,
+    "charspot_verify_min_mean_score": 0.85,
+    "new_class_slot_min": 93,
+    "new_class_defer_prob": 0.35,
+    "page_prior_boost": 0.15,
+    "page_stack_boost": 2.0,
+    "stack_case_max_page_face_ratio": 0.5,
+    "stack_case_rank_min": 10,
+    "stack_case_sim_max": 0.80
+  },
+  "punct": "。、，．！？!?「」『』（）()［］【】…ー・〜～：；／-♪♫",
+  "output": {
+    "version": "1.0",
+    "default_dir": "out"
+  }
+}
